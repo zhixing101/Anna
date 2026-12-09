@@ -1,3 +1,588 @@
+## Z026/12/09（三）
+
+### Q：
+
+Q:どうして視野は悪くなるのですか。
+
+A:視覚がってことですかね。どうしてものが見えなくなるのか。その発作の時に視覚能力を遮断するか、ということかと思いますが。
+
+これに関しては、今回、私たちの研究から言えることとしては、一次。一次視覚野の神経回路網において、先ほど述べたようなクラスター的な、
+
+こう特殊な規則的な構造がなくなることで、おそらく動機活動機活動は弱くなる。それによって、次のステップ、一次視覚野の後には、
+
+実は二次視覚野という領域に情報が送られるのですが、その送る力が弱まっているのではないかというふうに考えています。
+
+で、実際、神経活動を記録しても、一次視覚野においては、目を育てた。普通に育った動物でも、一個一個の細胞の活動の強さは変わらないんですが、
+
+二次宿主に行くと弱くなるということを私たち自身でも見出しており、最初のステップでは同期活動という側面で弱くなる。
+
+次のステップでそもそも反応できなくなる、という風になっているのではないかと考えられます。
+
+中英翻译和分析，重点单词，标出发音，语法分析，这个问题最新的科研情报
+
+### A：GPT
+
+这段日语讲的是一个很重要的脑科学问题：**为什么视觉能力会下降？为什么有些情况下，大脑中的神经细胞还能够对视觉刺激作出反应，但视觉信息却无法有效传递到下一个脑区？**
+
+它提出的核心机制是：
+
+> 视觉能力下降，不一定是单个神经细胞完全失去功能，也可能是神经细胞之间失去了协调活动，导致视觉信息无法有效传递。
+
+这与视觉神经科学中的**神经同步发火（神経活動の同期）和大脑视觉皮层的神经可塑性**密切相关。
+
+先说明：你提供的文字应该是语音识别转写，里面有几处明显错误。我会根据上下文和相关科研资料进行校正，并区分原文内容与推测。
+
+# **一、日文原文校正与中文翻译**
+
+## **1. 日文校正版**
+
+以下是根据语义整理的版本。部分无法仅凭文字确定的词，我会标注。
+
+**Q：どうして視野は悪くなるのですか。**
+
+**A：**
+
+視覚が、ということですかね。どうしてものが見えなくなるのか。その発作の時に視覚能力を遮断するか、ということかと思いますが。
+
+これに関しては、今回、私たちの研究から言えることとしては、一次視覚野の神経回路網において、先ほど述べたようなクラスター的な、こう特殊な規則的な構造がなくなることで、おそらく同期活動は弱くなる。
+
+それによって、次のステップ、一次視覚野の後には、実は二次視覚野という領域に情報が送られるのですが、その送る力が弱まっているのではないかというふうに考えています。
+
+で、実際、神経活動を記録しても、一次視覚野においては、目を閉じて育てた動物でも、普通に育った動物でも、一個一個の細胞の活動の強さは変わらないんですが、二次視覚野に行くと弱くなるということを私たち自身でも見出しており、最初のステップでは同期活動という側面で弱くなる。
+
+次のステップで、そもそも反応できなくなる、というふうになっているのではないかと考えられます。
+
+注意两处：
+
+- 「動機活動」应为「同期活動（どうきかつどう）」。
+- 「二次宿主」应为「二次視覚野（にじしかくや）」。
+- 「目を育てた」根据研究实验背景，很可能是「目を閉じて育てた」，即在发育期将动物双眼眼睑缝合、阻断视觉输入。不过，这一处仍需原始音频确认。
+
+## **2. 中文翻译**
+
+**问题：为什么视野会变差？**
+
+回答：
+
+你指的是视觉能力变差吗？也就是为什么我们会逐渐看不见东西？或者说，在某种发作发生时，视觉能力为什么会受到阻断？
+
+关于这个问题，根据我们这次的研究，可以这样解释：
+
+在大脑的初级视觉皮层（一次视觉野）中，原本存在一种类似簇状的、具有特殊规律性的神经回路结构。
+
+当这种特殊结构消失时，神经细胞之间的同步活动可能就会减弱。
+
+由此产生的结果是：初级视觉皮层接收到视觉信息后，本来需要将这些信息传递到下一个阶段，也就是次级视觉皮层（二次视觉野），但这种信息传递能力可能会下降。
+
+实际上，我们记录神经活动后发现：
+
+无论是视觉发育受到限制的动物，还是正常发育的动物，在初级视觉皮层中，单个神经细胞的活动强度并没有明显差异。
+
+但是，当观察次级视觉皮层时，神经活动就会明显减弱。
+
+因此，我们认为：
+
+第一阶段，神经细胞之间的同步活动减弱；
+
+第二阶段，传递到下一个视觉区域的信息不足，导致那里的神经细胞无法充分作出反应。
+
+也就是说，视觉能力下降可能不是单个神经细胞失去活动能力，而是神经细胞之间的协调机制出现了问题，导致整个视觉信息传递链条变弱。
+
+## **3. 英文翻译**
+
+**Q: Why does our visual field deteriorate?**
+
+**A:**
+
+Do you mean a deterioration in visual function? In other words, why do we gradually lose the ability to see things? Or are you asking how visual function becomes disrupted during an episode?
+
+Based on our research, we can suggest the following explanation.
+
+In the primary visual cortex, there is a special, regularly organized, cluster-like neural circuit structure.
+
+When this structure is lost, synchronized neural activity is likely to become weaker.
+
+As a result, the transmission of visual information from the primary visual cortex to the secondary visual cortex may become less effective.
+
+In our recordings, we found that the activity strength of individual neurons in the primary visual cortex did not differ significantly between animals raised under normal visual conditions and animals whose vision had been deprived during development.
+
+However, neural activity became weaker in the secondary visual cortex.
+
+We therefore propose a two-stage process:
+
+First, synchronized neural activity becomes weaker in the primary visual cortex.
+
+Second, the downstream visual cortex receives insufficient information and consequently responds less effectively.
+
+# **二、重点单词与发音**
+
+下面按脑科学和日语表达两个方面整理。
+
+| 日语        | 读音             | 中文     | 英文                          |
+| --------- | -------------- | ------ | --------------------------- |
+| 視野        | しや             | 视野     | visual field                |
+| 視覚        | しかく            | 视觉     | vision                      |
+| 視覚能力      | しかくのうりょく       | 视觉能力   | visual function             |
+| 発作        | ほっさ            | 发作     | attack / episode            |
+| 遮断する      | しゃだんする         | 阻断、切断  | block                       |
+| 一次視覚野     | いちじしかくや        | 初级视觉皮层 | primary visual cortex, V1   |
+| 二次視覚野     | にじしかくや         | 次级视觉皮层 | secondary visual cortex, V2 |
+| 神経回路網     | しんけいかいろもう      | 神经网络   | neural network              |
+| クラスター     | クラスター          | 簇、集群   | cluster                     |
+| 規則的       | きそくてき          | 有规律的   | regular                     |
+| 同期活動      | どうきかつどう        | 同步活动   | synchronized activity       |
+| 同期発火      | どうきはっか         | 同步发火   | synchronized firing         |
+| 神経細胞      | しんけいさいぼう       | 神经细胞   | neuron                      |
+| 活動の強さ     | かつどうのつよさ       | 活动强度   | activity strength           |
+| 神経活動を記録する | しんけいかつどうをきろくする | 记录神经活动 | record neural activity      |
+| 情報伝達      | じょうほうでんたつ      | 信息传递   | information transmission    |
+| 弱まる       | よわまる           | 变弱     | become weaker               |
+| 見出す       | みいだす           | 发现     | discover                    |
+| 視覚経験      | しかくけいけん        | 视觉经验   | visual experience           |
+| 視覚刺激      | しかくしげき         | 视觉刺激   | visual stimulus             |
+
+### **特别注意三个相近词**
+
+- **視野（しや）**：能看到的范围，例如视野缺损。
+- **視力（しりょく）**：看清物体细节的能力，例如视力0.5。
+- **視覚（しかく）**：更广义的视觉功能，包括感知、辨别、运动信息处理等。
+
+日语问题中的「視野は悪くなる」比较口语化。医学上更准确的表达可以是：
+
+- 視野が狭くなる（しやがせまくなる）：视野变窄。
+- 視野欠損（しやけっそん）：视野缺损。
+- 視力が低下する（しりょくがていかする）：视力下降。
+- 視覚機能が低下する（しかくきのうがていかする）：视觉功能下降。
+
+# **三、重点语法分析**
+
+### **1. ～ことが言える**
+
+原文：
+
+「今回、私たちの研究から言えることとしては」
+
+意思：根据我们这次的研究，能够得出的结论是……
+
+结构：
+
+\\[ 名词＋から＋言えること \\]
+
+例句：
+
+- この研究から言えることは何ですか。
+  - 从这项研究能够得出什么结论？
+- 現時点で言えることは限られています。
+  - 目前能够确定的事情有限。
+
+科研报告中经常使用。
+
+### **2. ～ことで**
+
+原文：
+
+「特殊な規則的な構造がなくなることで」
+
+意思：由于特殊的规律性结构消失。
+
+结构：
+
+\\[ 动词辞书形＋ことで \\]
+
+表示通过某种行为或由于某种变化，产生后续结果。
+
+例句：
+
+- 神経回路が変化することで、情報伝達が弱くなる。
+- 視覚刺激を与えることで、神経活動が変化する。
+
+### **3. ～のではないかと考えています**
+
+原文：
+
+「その送る力が弱まっているのではないかというふうに考えています」
+
+意思：我们认为，信息传递能力可能正在减弱。
+
+这是科研日语中非常重要的委婉推论表达。
+
+比较：
+
+| 表达                   | 语气         |
+| -------------------- | ---------- |
+| 弱くなっています             | 已经变弱       |
+| 弱くなると思います            | 我认为会变弱     |
+| 弱くなる可能性があります         | 有变弱的可能     |
+| 弱くなっているのではないかと考えています | 我们推测可能正在变弱 |
+
+科研人员通常不会把尚未充分验证的机制直接说成确定事实。
+
+### **4. ～にもかかわらず**
+
+原文对应的意思：
+
+「視覚反応強度が低下しないにもかかわらず」
+
+意思：尽管视觉反应强度没有下降……
+
+这是科研论文中常见的转折结构。
+
+例如：
+
+\- 一次視覚野の活動が維持されているにもかかわらず、二次視覚野の活動は低下した。
+
+尽管初级视觉皮层的活动仍然保持，次级视觉皮层的活动却下降了。
+
+### **5. ～というふうになっているのではないか**
+
+意思：我们认为可能形成了这样一种机制。
+
+「というふうに」是口语中用来概括、解释或推测的表达。
+
+正式论文可以改成：
+
+「このようなメカニズムが存在する可能性があると考えられる。」
+
+即：可以认为存在这种机制的可能性。
+
+# **四、这段研究到底发现了什么？**
+
+这是最值得理解的部分。
+
+## **1. 正常视觉信息传递路径**
+
+[Visual information processing in the brain     Visual information processing in the brain follows a structured pathway that transforms light into perception. Here’s a concise overview of how it… | Sherif Kamal](https://images.openai.com/static-rsc-4/Fgwr47tYAUjyhOc1Apz1FXX-77ykl9oFLVu6gtEQhae0sTdSLCb41hI1CAN-BfbpcC5m9F8RY1ftISGvLWdDsnSdCX120u0d6hNihWmiBmtOeAE8dBV1HWucZokQdV8khZFJBwvTaonXKIrtqI5ckRi-ABnTzgRd6ltiQk0iRnk?purpose=inline)
+
+[linkedin.com](https://www.linkedin.com/posts/sherif-kamal-8b597a12_visual-information-processing-in-the-brain-activity-7323202414944120832-DBGc?utm_source=chatgpt.com)
+
+视觉信息大致沿着以下路径传递：
+
+**视网膜（Retina）**
+
+接收光线并转换为神经信号
+
+**外侧膝状体（LGN）**
+
+丘脑中的视觉信息中继站
+
+**初级视觉皮层 V1**
+
+提取边缘、方向、空间频率等特征
+
+**次级视觉皮层 V2**
+
+进一步整合视觉特征
+
+**更高级视觉区域**
+
+参与物体识别、空间处理、运动感知等
+
+这不是一条简单的单向流水线。视觉区域之间还存在大量反馈连接、平行通路和皮层下通路。
+
+## **2. 研究的关键：细胞还在工作，但协作出了问题**
+
+可以用一个简单的比喻：
+
+假设一个乐团有100名演奏者。
+
+正常状态：
+
+- 每个人都能演奏。
+- 每个人的音量正常。
+- 演奏者按照节奏相互配合。
+- 最终音乐能够完整地传到听众那里。
+
+异常状态：
+
+- 每个人仍然能够演奏。
+- 单独听每个人，音量没有明显变化。
+- 但演奏节奏不一致。
+- 合奏效果变差。
+
+这就是神经同步活动的意义。
+
+[Spikes timed through inhibition | Nature](https://images.openai.com/static-rsc-4/NsUrzYdIRRzUG2H8CeyzygB0AE32YjDUxkaLdRSOCnBHFmpFEHlOtMNkNsUzJBBW8tDcliSFiDAKbVK2DGtIgzC6tYgUgrOlXEPREMGyWFXvq-YJkKjbnbSAiDLIIi3mOFuLgriKYw4Un3IEaZ5p1LFyQDIB1bHU8WcGfkGyY6o?purpose=inline)
+
+[nature.com](https://www.nature.com/articles/481446a?utm_source=chatgpt.com)
+
+在神经科学中：
+
+- 单个神经元的放电强度，反映它自身的反应。
+- 多个神经元的同步发火，反映它们是否能够协调传递信息。
+- 下游脑区的反应，则能反映信息是否有效到达下一阶段。
+
+所以：
+
+**单个神经元正常，不代表整个神经网络正常。**
+
+这正是这段研究最重要的思想。
+
+# **五、对应的真实科研论文：这段话来自什么研究？**
+
+我找到了一份日本科研费（科研費）正式研究成果报告，内容与你提供的访谈高度吻合。
+
+高度吻合的研究资料
+
+**研究名称（日文）**
+
+領野間情報伝達を担う投射先選択的な神経細胞間の同期発火
+
+**英文名称**
+
+Synchronous firing between target-selective neurons responsible for inter-cortical communication
+
+**研究负责人：** 石川理子（Ayako Wendy Ishikawa）
+
+**研究机构：** 自然科学研究机构生理学研究所等相关研究团队
+
+**研究期间：** 2017—2019年
+
+**科研项目编号：** 17K14942
+
+[日本科研费官方研究成果报告 PDF](https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-17K14942/17K14942seika.pdf?utm_source=chatgpt.com#page=3)
+
+这份报告第150—168行，正好记录了你这段访谈中的核心发现：
+
+1. 双眼眼睑缝合的幼年大鼠，V1神经元之间的同步发火程度下降。
+2. 但V1单个神经元的视觉反应强度没有明显下降。
+3. 在这个微小神经回路网缺失模型中，V2的神经活动明显减弱。
+4. 研究团队据此认为，V1内部的微小神经回路网可能承担跨脑区信息传递功能。
+
+   [image](https://www.google.com/s2/favicons?domain=https://kaken.nii.ac.jp\&sz=32)
+
+   KAKEN
+
+
+
+## **1. 2018年正式发表的论文**
+
+[Развитие модульной организации зрительной коры и механизм формирования нейронных ответов](https://images.openai.com/static-rsc-4/VDXHAELgbk5CyyOO1NqXSo40DG36PsLWeOcVxjJ2-Ay96bSaa7M0dY9ukcTtvrGz_MbiB1MSWPKErSYv-2p_Ff1PSBHHquec8T6He5NfZ20X9uGj3QXWPut_yjzlMIMLN7YjsB8GCbb8wyHGhcO7R_Hfl503bWfBGXd6yFpouCo?purpose=inline)
+
+[techinsider.ru](https://www.techinsider.ru/news/news-1707485-kogda-novorojdennyi-otkryvaet-glaza-ego-mozg-tolko-uchitsya-videt/?utm_source=chatgpt.com)
+
+**Experience-Dependent Development of Feature-Selective Synchronization in the Primary Visual Cortex**
+
+作者：Ayako Wendy Ishikawa、Yukio Komatsu、Yumiko Yoshimura
+
+期刊：*The Journal of Neuroscience*
+
+发表日期：2018年9月5日
+
+DOI：10.1523/JNEUROSCI.0027-18.2018
+
+[阅读全文（PubMed Central，开放全文）](https://pmc.ncbi.nlm.nih.gov/articles/PMC6596082/?utm_source=chatgpt.com)[DOI论文原文](https://doi.org/10.1523/JNEUROSCI.0027-18.2018?utm_source=chatgpt.com)
+
+论文的核心发现：
+
+- V1浅层（第2—4层）中，视觉反应特征相似的神经元会形成选择性的同步发火。
+- 这种同步活动依赖发育阶段的视觉经验。
+- 深层（第5—6层）的同步活动对视觉经验的依赖程度较低。
+- 研究认为，浅层的选择性同步可能帮助把更精细的视觉信息传递给高级视觉皮层。
+
+  [image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+  PMC
+
+
+
+这里特别值得注意：浅层与深层的神经网络承担不同的连接和信息处理功能，不是所有神经细胞都以相同方式受到视觉经验影响。
+
+## **2. 最新科研进展：2026年的研究**
+
+这几年，研究方向已经进一步发展到成年视觉皮层的可塑性、神经网络重组以及视觉丧失后的适应。
+
+**研究 A：成年后失明，大脑视觉皮层会怎样变化？**
+
+2026年1月27日发表
+
+*Rapid plasticity of default-mode local network architectures following adult-onset blindness*
+
+期刊：*Cell Reports*
+
+研究团队观察成年动物失去视觉输入后的V1变化，发现：
+
+- 视觉输入消失后，V1并非完全沉默。
+- 部分兴奋性神经元和抑制性神经元的自发活动相关性增加。
+- 神经网络结构会快速发生选择性重组。
+
+这说明视觉丧失以后，大脑仍有适应和重组能力。
+
+[阅读2026年研究论文](https://www.sciencedirect.com/science/article/pii/S2211124725014925?utm_source=chatgpt.com)
+
+**研究 B：视觉经验如何重组抑制性神经回路？**
+
+2026年2月13日发表
+
+*Visual experience drives functional reorganization of cortical GABAergic circuits*
+
+研究发现，丰富多样的视觉经验可以改变V1中不同抑制性神经元的活动，并增强神经同步与视觉选择性。
+
+特别涉及：
+
+- SST抑制性神经元。
+- VIP抑制性神经元。
+- Beta节律（15—30 Hz）。
+- 神经元群体的同步活动。
+
+这说明成年大脑并不是完全固定的，视觉经验仍然能够改变神经网络的功能组织。
+
+[阅读2026年研究论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12918845/?utm_source=chatgpt.com)
+
+另外，2015年的一项人类fMRI研究比较了先天失明、后天失明和正常视力人群，发现失明者视觉皮层不同区域之间的自发活动相关性发生变化。这为动物实验中的视觉皮层可塑性提供了人类研究层面的补充。
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+
+
+# **六、非常重要：这项研究与青光眼、视野缺损有什么关系？**
+
+这里需要特别区分。
+
+你之前关注过青光眼、眼压升高和视野恶化。这段研究虽然涉及视觉能力下降，但它研究的并不是青光眼本身。
+
+| 比较项目        | 这段研究          | 青光眼                 |
+| ----------- | ------------- | ------------------- |
+| 研究对象        | 发育期视觉受限的大鼠    | 视神经及视网膜神经节细胞损伤      |
+| 主要部位        | 大脑V1、V2视觉皮层   | 视网膜神经节细胞、视神经及后续视觉通路 |
+| 主要机制        | 神经回路发育与同步活动异常 | 神经节细胞及轴突逐渐损伤        |
+| 研究重点        | 视觉信息如何传递      | 视觉信号从眼睛到大脑的通路如何受损   |
+| 是否直接证明青光眼机制 | 否             | —                   |
+
+[General Characteristics and Pathophysiology of Glaucoma | Encyclopedia MDPI](https://images.openai.com/static-rsc-4/KzmgDfnVCyZivymePx9Z_jKcikQ5h4_sBzJyMlZgt93hAwUm9cgCgKlbmh_F2kxbARUH8PKn5fmpvEOBMceDM9Zns3sAqsif31Vq-gSbUMDgmqFMqFWvULZ521N0g_u-sKaGJ9BWsyZaEXmfRvfZFWw1ceS7gGNOmB1IdSA9-qc?purpose=inline)
+
+[encyclopedia.pub](https://encyclopedia.pub/entry/48596?utm_source=chatgpt.com)
+
+青光眼通常涉及视网膜神经节细胞及其轴突的进行性损伤。随着损伤发展，传递到大脑的视觉信号会减少，视野可能逐渐出现缺损。
+
+而这段研究强调的是另一层问题：
+
+**即使视觉信号到达初级视觉皮层，神经元之间的协调活动出现问题，也可能影响后续信息处理。**
+
+两者可以放在同一条视觉信息通路中理解，但不能把动物发育期的实验结果直接当作青光眼患者视野恶化的原因。
+
+## **七、对你的实际意义：值得向眼科医生询问什么？**
+
+如果你想把这项研究与自己的青光眼随访联系起来，可以关注三个问题：
+
+1. 目前的视野缺损是否与视网膜神经纤维层（RNFL）及黄斑神经节细胞层（GCC）的损伤相对应？
+2. OCT检查显示的视神经损伤，与视野检查（Humphrey Visual Field）是否一致？
+3. 除眼压控制外，是否有必要评估其他影响视觉功能的因素？
+
+目前，这项神经同步研究不能作为青光眼治疗的新方案，也没有证据表明通过训练同步活动就能恢复已经丧失的视野。
+
+如果出现突然的视野下降、视力骤降或眼痛，应及时接受眼科急诊评估，不要等到下一次常规检查。
+
+# **八、建议记住的五个科研关键词**
+
+**1**
+
+**同期発火**（どうきはっか）
+
+Synchronous firing
+
+多个神经元协调地同时放电。
+
+**2**
+
+**神経回路網**（しんけいかいろもう）
+
+Neural circuit network
+
+神经细胞之间构成的连接结构。
+
+**3**
+
+**一次視覚野**（いちじしかくや）
+
+Primary visual cortex
+
+大脑视觉信息处理的主要初级区域。
+
+**4**
+
+**二次視覚野**（にじしかくや）
+
+Secondary visual cortex
+
+接收并进一步处理V1信息的视觉区域。
+
+**5**
+
+**神経可塑性**（しんけいかそせい）
+
+Neuroplasticity
+
+神经系统根据经验或损伤改变结构和功能的能力。
+
+**最后用一句话概括这项研究：**
+
+> 视觉并不只是眼睛接收到信号、大脑中的单个神经元作出反应；更重要的是，神经元之间必须协调工作，才能把视觉信息有效地传递和整合。
+
+这也是从传统的眼科研究走向现代脑科学研究的一个重要视角。
+
+### Deep seek
+
+**原文是一段日语口语化的学术访谈回答，讨论的是精神分裂症等病理状态下视觉功能恶化的神经机制。** 说话者认为，核心原因在于初级视皮层（一次視覚野）的神经回路结构异常，导致神经活动（尤其是同步化活动）减弱，进而使向次级视皮层传递的信号变弱，最终表现为视觉能力下降。
+
+### 中日英翻译
+
+**日语原文（整理后）：**
+> どうして視野は悪くなるのですか。
+> 視覚がってことですかね。どうしてものが見えなくなるのか。その発作の時に視覚能力を遮断するか、ということかと思いますが。
+> これに関しては、今回、私たちの研究から言えることとしては、一次視覚野の神経回路網において、先ほど述べたようなクラスター的な、こう特殊な規則的な構造がなくなることで、おそらく動機活動（注：应为“神経活動”的口误或转写错误）は弱くなる。それによって、次のステップ、一次視覚野の後には、実は二次視覚野という領域に情報が送られるのですが、その送る力が弱まっているのではないかというふうに考えています。
+> で、実際、神経活動を記録しても、一次視覚野においては、目を育てた。普通に育った動物でも、一個一個の細胞の活動の強さは変わらないんですが、二次視覚野に行くと弱くなるということを私たち自身でも見出しており、最初のステップでは同期活動という側面で弱くなる。次のステップでそもそも反応できなくなる、という風になっているのではないかと考えられます。
+
+**中文翻译：**
+> 问：为什么视野会变差呢？
+> 答：您是指视觉吗？就是为什么看不见东西了。我想这大概是在问，发作时视觉能力是否被阻断了。
+> 关于这一点，从我们这次的研究能够得出的结论是：在初级视皮层的神经回路网络中，由于失去了刚才提到的那种簇状的特殊规则性结构，神经活动恐怕会减弱。因此，在下一个阶段，也就是初级视皮层之后——实际上信息会被送往一个叫次级视皮层的区域——我们认为，这个传送的力度可能变弱了。
+> 而且，实际上记录神经活动时发现，在初级视皮层，即便是正常培育的动物，单个细胞的活动强度并没有变化，但我们自己也发现，到了次级视皮层就变弱了。也就是说，在最初阶段，是在同步活动这一层面上变弱；到了下一个阶段，则变得根本无法反应了。
+
+**英文翻译：**
+> **Q:** Why does the visual field deteriorate?
+> **A:** You mean vision? Why we can no longer see things. I suppose you're asking whether visual capacity is blocked during that episode.
+> Regarding this, what our research can say this time is that in the neural circuitry of the primary visual cortex, the loss of the cluster-like, peculiar regular structure I mentioned earlier likely weakens neural activity. As a result, at the next step—after the primary visual cortex, information is actually sent to an area called the secondary visual cortex—we believe the strength of that transmission is weakened.
+> In fact, when we record neural activity, in the primary visual cortex, even in normally reared animals, the activity strength of individual cells does not change. But we ourselves have found that when it reaches the secondary visual cortex, it becomes weaker. So at the first step, it weakens in terms of synchronization, and at the next step, it becomes unable to respond at all.
+
+### 重点单词与发音
+
+| 日语 | 读音（罗马字） | 中文 | 英文 |
+|---|---|---|---|
+| 視野 | shiya | 视野 | visual field |
+| 視覚 | shikaku | 视觉 | vision |
+| 発作 | hossa | 发作 | episode / seizure |
+| 遮断 | shadan | 阻断 | block / suppress |
+| 一次視覚野 | ichiji shikakuyа | 初级视皮层 | primary visual cortex (V1) |
+| 二次視覚野 | niji shikakuyа | 次级视皮层 | secondary visual cortex (V2) |
+| 神経回路網 | shinkei kairo-mō | 神经回路网络 | neural circuitry / network |
+| 同期活動 | dōki katsudō | 同步活动 | synchronized activity |
+| 神経活動 | shinkei katsudō | 神经活动 | neural activity |
+
+### 语法分析要点
+
+1. **「〜ということかと思いますが」**：委婉的推测表达，“我想是不是……”。用于将对方的提问转化为自己的理解，体现口语中的缓冲语气。
+2. **「〜のではないかというふうに考えています」**：学术口语中常见的谨慎断言句式。“我们倾向于认为是不是……”。`の` 为形式名词，`ではないか` 表推测，`ふうに` 表方式。
+3. **「〜ことで」**：表原因/理由。“由于……（这件事）”。此处连接“规则结构消失”与“神经活动减弱”的因果关系。
+4. **「〜んですが」**：口语转折铺垫。`ん` 为 `の` 的口语音，用于引出下文或缓和语气，本身不译出。
+5. **「〜という風になっているのではないかと考えられます」**：双重推测叠加。`という風になっている`（变成了这样一种状态）+ `のではないか`（是不是）+ `と考えられます`（可以认为），整体表达高度保留的学术判断。
+
+### 最新科研情报补充
+
+你转写的这段访谈内容，与2026年前后的视觉神经科学研究方向高度吻合。原文提到的“初级视皮层同步活动减弱→次级视皮层反应减弱”的链条，在当前文献中可以得到部分印证与拓展：
+
+**关于初级视皮层（V1）的同步化与Gamma振荡**：V1的神经活动同步化，尤其是gamma频段（约30–80 Hz）的振荡，依赖于锥体神经元与表达小清蛋白的中间神经元（PVI）之间的兴奋-抑制回路。在精神分裂症中，V1的gamma功率确实被观察到降低，这与刺激编码缺陷一致。2026年的一项计算建模研究进一步指出，V1的刺激锁相gamma振荡比前额叶的持续gamma振荡“更稳定”，需要更大程度的突触改变才能被破坏——这意味着原文所说的“第一步变弱”在V1层面可能需要相当程度的病理累积才会显现。
+
+**关于从V1到V2的信息传递**：传统观点将外侧膝状体（LGN）视为被动中继，但2026年《Journal of Neuroscience》的综述强调，视觉丘脑是“主动的、动态调节的节点”，皮层反馈、局部抑制和神经调质状态都会塑造传向皮层的信号。原文“送る力が弱まっている”的直觉，与“丘脑-皮层通路增益调节异常”的现代框架方向一致。
+
+**关于视网膜的上游作用**：2026年提出的“精神分裂症知觉理论”（PerTh）将起点进一步前移到视网膜多巴胺信号的不稳定性，认为视网膜作为“主增益控制器”的失调会产生持续噪声化的视觉输入，经丘脑-皮层通路上传后，最终导致显著性形成异常。这补充了原文未涉及的更上游环节：V1的同步化减弱，可能并非孤立事件，而是从视网膜到皮层整条增益控制链上的某一环出了问题。
+
+**需要注意的局限性**：原文提到的“簇状规则结构消失”和“细胞活动强度在V1不变、到V2变弱”是说话者自身研究的初步结论，目前搜索到的公开文献中尚未见到直接对应的同行评议论文全文。上述科研情报提供的是背景框架和相邻证据，不能等同于对该特定发现的独立验证。
+
+
+
+
 ## Z026/07/19（日）
 
 ### Q：十二生肖和十二星座来历，中日英，如何高效记忆，守护星及原因，与五行的关系
