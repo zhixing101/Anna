@@ -1145,7 +1145,422 @@ The Guardian
 
 如果要选一本2026年值得深入阅读和讨论的普利策获奖作品，它非常值得关注。
 
+### Q：欢迎龙餐馆，内容主创介绍，评价影响
 
+### A：GPT
+
+# **《欢迎来龙餐馆》：主创、故事原型、艺术表达与社会影响**
+
+[电影《欢迎来龙餐馆》：看完只想好好吃饭，愿世界和平_生活_雷马克_烟火](https://images.openai.com/static-rsc-4/PN44XFXNSu4XqzyaRNcwt74T4-U-_Iq6ftzHWQOp2ExbVithFTpeqno8vXIru9HTYU09FV164r_FzTNzYToHPVI0eowx8zrIm2PYC0Rs65S5IU56QE0qIANeXAYBx1r1CTW72-So4rqoCJyKoiRcR0S-p6ErpwId00y8VS6dzLI?purpose=inline)
+
+[sohu.com](https://www.sohu.com/a/1062107113_121106875?utm_source=chatgpt.com)
+
+\*\*《欢迎来龙餐馆》（Once Upon a Time in the Middle East）\*\*是2026年上映的一部中国战争题材电影，由文牧野执导、宁浩监制，沈腾、蒋奇明领衔主演。
+
+它最有意思的地方，是把两个看似不相干的东西放在一起：**中餐馆里的锅碗瓢盆，与中东战场上的枪炮硝烟。**
+
+影片讲述中国厨师徐福为了养家还债，远赴中东，与马俊生共同经营一家中餐馆。餐馆逐渐兴旺，战争却突然打破了他们的生活。原本只想谋生的普通人，逐渐面临如何面对战争、帮助他人以及保护生命的选择。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.hbfilm.com.cn\&sz=32)
+
+美食反战大片《欢迎来龙餐馆》今日全国公映--湖北长江电影集团有限责任公司+1
+
+
+
+它并非单纯的战争动作片，也不是传统的美食喜剧，而是借一家餐馆讨论战争、和平、普通人的生存，以及不同文化之间的理解。
+
+## **一、主创团队：为什么这几个人的组合值得关注？**
+
+[Wen Muye – Movies, Bio and Lists on MUBI](https://images.openai.com/static-rsc-4/xxvHo07ZwwtoEwD6TNCc7-kuV_HZLb6hy5h5pgtbMFCwHSttQo0oREmKfwTWtXR4e97zjUA94Qr7uMUCukVAsifwY8IRlXGtWkqFwwAuFTd7vEVLcENu8cl7IyNaBGO1Is8uaaU-i91yAucuhLtN2BaKF6CQZG3mXwGrB5nR440?purpose=inline)
+
+**导演、编剧：文牧野**
+
+代表作：《我不是药神》《奇迹·笨小孩》。
+
+擅长从普通人的生活困境切入，关注制度、社会环境与个人命运之间的关系。本片的创作构想据他本人介绍，始于2017年。
+
+[专访“坏猴子”宁浩：拿好玩对抗无望与恐惧_中国](https://images.openai.com/static-rsc-4/amwB6Jyy6ebtKdFsSl5KLKRl9VWMrB6qdMFWLY9vp4f6g3h34I3bdFMfiOyoizjCPDRm8XaM9AGGDqjelps5O3BTmppm9Bc7daXY7JCwpQgL220K1YWRGo_oZ4vqiRc6goX9UTD5H5giflFp9OkmQQGOMhwDfnWd3TGEoREnnlY?purpose=inline)
+
+**监制：宁浩**
+
+代表作：《疯狂的石头》《疯狂的赛车》《无人区》。
+
+以黑色幽默、多线叙事和现实观察见长。与文牧野的合作，延续了坏猴子影业支持青年导演、关注现实题材的创作脉络。
+
+[Шэнь Тэн (Shen Teng, 张大) - актёр - фильмография - азиатские актёры - Кино-Театр.Ру](https://images.openai.com/static-rsc-4/rMRHfKm8DIMrZl2ZBMKaLGTRCquuDXC7H80ykzkWNbWQx_xCm9b1pRLu-T1C0WjJ7154NUgBz48RJPYjTgTMfihU_s8AiCDcSUEuqVt8ePKzq4DQcDcn_T5gqr1MzndZwCFuHnb2wZmeJS1lKiotgi2WgwGuuaRiTVVEtBaWO2E?purpose=inline)
+
+**主演：沈腾 饰徐福**
+
+代表作：《夏洛特烦恼》《飞驰人生》《满江红》。
+
+本片的重要突破，是从熟悉的喜剧表演转向更克制的情绪表达，饰演一个在异国谋生、逐渐承担责任的中国厨师。
+
+[蒋奇明 - 朋影圈平台](https://images.openai.com/static-rsc-4/X4E86T6ANupG9adMvRZogsvPk9a9Csgmyj_YsPWtFdcvzOZKkDl_YJI9diNND2ZWFCMPny0VZpX1i32tya-hR8DunnwE6PBMdvkU_G509xCOf6FU7slbscVuTJycvwTsAoHSGTM2i31WJ1Q5A0h3jh9ChHc9RFHSvJFFRaKKf_4?purpose=inline)
+
+**主演：蒋奇明 饰马俊生**
+
+代表作：《漫长的季节》《边水往事》。
+
+他的表演特点是生活化、细节丰富，能够呈现普通人物身上的复杂性，与沈腾形成性格和表演节奏上的对照。
+
+[李治廷-快懂百科](https://images.openai.com/static-rsc-4/G8c5fQFFDR1UxdWL3dsj-hi2yhrio8u36F_UZ6ZxpA3HwODl6T0YAAUfWg7_pta4flEjeWxp7bR1MIElRo-xdFeNg4okOPekenUei5I6tC61QjVHvHm-zGOZd9EC1JUt7iFuxnLM7GdYoB-r-33GXlB4EFGj008V9kAfIVEbvck?purpose=inline)
+
+**主演：李治廷**
+
+参与影片的多文化人物群像。影片还启用了不同文化背景的演员及当地儿童演员。
+
+其他重要创作人员：
+
+| 职务        | 人员         |
+| --------- | ---------- |
+| 编剧        | 文牧野、郎群力、钟伟 |
+| 摄影指导      | 王博学        |
+| 美术指导、造型指导 | 李淼         |
+| 剪辑指导      | 刘景灏        |
+| 配乐        | 黄超         |
+
+这些主创信息可从影片出品方、北京大学映后活动及中国传媒大学对美术指导的介绍交叉确认。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.hbfilm.com.cn\&sz=32)
+
+《欢迎来龙餐馆》定档8月11日--湖北长江电影集团有限责任公司+2
+
+
+
+## **二、故事原型：并不是完全虚构，也不是某一个人的传记**
+
+这是理解影片最重要的背景。
+
+文牧野在采访中说，创作灵感可以追溯到2017年。当时他看到有关中国人在中东经营餐馆的报道：即使当地处于战乱之中，仍有人选择留下来经营生活。
+
+他由此想到一个问题：
+
+**当战争摧毁人们的正常生活时，一家餐馆还能做什么？**
+
+影片主要参考了两组真实经历。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.chinanews.com\&sz=32)
+
+中国新闻网+2
+
+
+
+[真的有人在伊拉克，开了家“龙餐馆”！](https://images.openai.com/static-rsc-4/M89iHYGTHgT5FW-jnm2hPLujN-GBjwMuDKm5n_e9ALd4tXidaKoC6ykFrv1mW7o4Tz6UtiarmDG7-oZt7z_5baRg2XnroK5aRCIEIeKcSQhCTpK-CleL1GE3LFrmE3uUn7LKc8xyVOWSewS_XyxZg7mX6JI2_wQZ3Fg0lhZ-eiE?purpose=inline)
+
+**原型之一：陈宪忠——长期生活在伊拉克的中国人**
+
+- 早年毕业于北京大学阿拉伯语专业。
+- 1984年以翻译身份来到伊拉克。
+- 后来在巴格达经营中餐馆“宴龙湾”。
+- 2004年前后，餐馆成为战乱环境下中国人及其他人员聚集、寻求帮助的场所。
+
+他的经历体现了长期在异国生活的中国人如何面对战争和社会动荡。
+
+[战火中真实的“龙餐馆”\_凤凰网](https://images.openai.com/static-rsc-4/YkY5dzxvPkH44PB1ztiFLhpE35kQ1q3lnWXY5gVGMzzStloeYWRN2ILKnQpkrBiFGtQ0a-CtT9Zwnh6fcFIo5gz6GXpTEcDeJHpzpRudwtWNEEyJ4lxRNLxz_WRC0mu0So7ihHJRe8zpC3epNfBejcnva6cDKg5kzXPtl788_Pk?purpose=inline)
+
+**原型之二：刘磊、帅学军——战乱中的创业者**
+
+- 2003年伊拉克战争期间，两人从深圳前往伊拉克。
+- 在巴格达经营“中国龙”餐馆。
+- 主要客户包括在当地工作的外国人员和美军人员。
+- 据财新报道，两人经营餐馆一年多，回国时带回约308万元人民币。
+
+他们的经历后来被记录在纪实作品《伊拉克，在死神脚下揾钱》中。
+
+[image](https://www.google.com/s2/favicons?domain=https://m.thepaper.cn\&sz=32)
+
+m.thepaper.cn+1
+
+这里有一个值得注意的区别：
+
+**现实中的两组人物，既有在战争中帮助他人的经历，也有在战乱环境中寻找商业机会的经历。**
+
+电影把这些复杂经历重新组织成徐福、马俊生等人物的命运线索。不能把徐福理解成某一个真实人物的完整复刻，也不能把电影中的全部救援情节当成历史事实。
+
+如果想了解电影之外更真实、更复杂的经历，我特别推荐这本书：
+
+[《欢迎来龙餐馆》原型故事：真实故事比银幕荒诞|伊拉克|刘磊|巴格达|作家出版社|沈腾_新浪军事_新浪新闻](https://images.openai.com/static-rsc-4/SpXJmaj13tC8RYViWU7X21GudFukpjLmF-o9Mkbc0JvefOUpGwk1eXGOwLwBG_uzR6796pCUzqQ7VqM5ajW0s7j0IT4pZdp9Shkbtekz8LmLQWwMEWuIgW48Q_JOYhUe4zh28afoux29sqCHeUWPRcKjoZlQz94qIf9GhQWkpTI?purpose=inline)
+
+**《伊拉克，在死神脚下揾钱》**
+
+刘磊、帅学军口述，胡坚记录。
+
+它提供了电影没有完全展开的另一面：战争中的商业机会、风险、跨文化经营，以及普通人对财富和生存的选择。
+
+[image](https://www.google.com/s2/favicons?domain=https://m.thepaper.cn\&sz=32)
+
+m.thepaper.cn+1
+
+## **三、影片的艺术表达：一口锅与一场战争**
+
+我认为这部电影最成功的地方，是它找到了一个非常有力量的叙事空间——中餐馆。
+
+### **1. 炉火与战火：两种完全不同的秩序**
+
+[年度战争片，龙餐馆凭什么_凤凰网](https://images.openai.com/static-rsc-4/eS-bTvNa35JJpS4K8zUZFihyD7w0ubnQV-F-xImXnCNZuDuGojDKxL-ZuSogdc_wAP7bHFVQEosRl98kiAcYTvTEN-q8SyDVfMH4IXqNiErT77JMQi5fdxQtDO-8IlYELkHFwt-0WmHvttjrIdL6jgZxfAUFwhWmz2DuxeU8wos?purpose=inline)
+
+**炉火**
+
+做饭、合作、生活、家庭、温暖。
+
+[欢迎来龙餐馆 - 电影专题站 | 沈腾 文牧野 2026暑期档](https://images.openai.com/static-rsc-4/5sq9874JuXMgMj6NLr4ZPKFavKxFjTP-UQpgbRLuo8OftL8LnuOXssIf-8ldp86gJIXOVOBKfbnxmBr7aeRDcsr9B6Cj4DBd7R_A5JLQEJI2DSDahcZ4SbXboyRFHPp57KVvgej46EZ1x9lZLsIHAA1thAovablHXjCkQCuytkM?purpose=inline)
+
+**战火**
+
+破坏、恐惧、流离失所、死亡、失序。
+
+做饭需要秩序：准备食材、控制火候、安排时间、等待食物成熟。
+
+战争则摧毁秩序：昨天还在一起吃饭的人，今天可能就失散了。
+
+文牧野在采访中解释，美食代表温暖、光明和安稳，战争则意味着死亡和破碎家庭。将两者并置，是影片最核心的视觉和情感表达。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.chinanews.com\&sz=32)
+
+中国新闻网+2
+
+
+
+### **2. 餐馆不只是餐馆，而是一个微型社会**
+
+龙餐馆里有：
+
+- 中国厨师；
+- 中国经理；
+- 当地经营者；
+- 当地儿童；
+- 不同国家的顾客；
+- 不同文化和宗教背景的人。
+
+他们原本只是因为生意和食物聚集在一起，却逐渐形成一种临时的共同生活。
+
+这使餐馆具有了象征意义：
+
+**国家之间可能有冲突，宗教之间可能有差异，但普通人仍然可以通过一顿饭建立关系。**
+
+影片并没有把和平表达成宏大的政治口号，而是落在做饭、吃饭、照顾孩子这些具体行动上。
+
+### **3. 人物弧光：从谋生到承担责任**
+
+徐福一开始远赴中东，是为了养家和还债。
+
+他不是一个天生的英雄，也不是为了某种宏大理想去拯救别人。
+
+随着战争发生，他逐渐从一个只想保护自己的人，变成愿意承担责任、保护孩子的人。
+
+这条人物变化线很重要：
+
+## **徐福的人物变化**
+
+谋生者
+
+**我只想把自己的日子过好**
+
+旁观者
+
+**战争已经影响到我的生活**
+
+承担者
+
+**我不能只顾自己**
+
+守护者
+
+**在危险中保护他人的生命**
+
+文牧野在采访中把徐福与马俊生的搭档关系解释为从“小家”向“大家”的延伸：龙餐馆逐渐成为一个临时家庭。
+
+[image](https://www.google.com/s2/favicons?domain=https://news.sina.cn\&sz=32)
+
+news.sina.cn+1
+
+
+
+## **四、评价：这部电影好在哪里？又有什么局限？**
+
+### **值得肯定的五个方面**
+
+**1. 题材选择有新意。**
+
+中国电影表现战争，过去经常采用军人、战场、国家冲突的视角。这部电影选择海外中餐馆和普通华人，拓展了战争题材的叙事空间。
+
+**2. 沈腾的表演转型。**
+
+观众熟悉的是喜剧演员沈腾，但徐福不是一个依靠笑料推动的角色。他需要表现疲惫、犹豫、恐惧、失去和责任感。
+
+这种克制的表演，扩大了他作为演员的可能性。
+
+**3. 蒋奇明的生活化表演。**
+
+马俊生与徐福的性格不同：一个相对灵活、善于处理人际关系，一个更直接、更重视实际行动。两人的关系让故事具有生活气息。
+
+**4. 美术和场景构建。**
+
+美术指导李淼带领团队在青岛东方影都搭建了大规模的中东城镇和餐馆场景。中国传媒大学的报道提到，剧组使用14个摄影棚、9个置景车间完成相关场景构建。
+
+这使餐馆和城市不只是背景，而成为推动故事发展的重要空间。
+
+[image](https://www.google.com/s2/favicons?domain=https://fx.xwapp.moe.gov.cn\&sz=32)
+
+fx.xwapp.moe.gov.cn
+
+
+
+**5. 反战表达比较生活化。**
+
+影片没有只强调战争的宏大政治后果，而是让观众看到：战争会让一个孩子失去家庭，让一家餐馆无法正常营业，让一顿饭变得奢侈。
+
+上观新闻的影评将它概括为一部“不太好笑，但好看”的严肃反战剧情片。这个评价也提醒观众，不要因为沈腾的名字和美食宣传，就把它当成轻松喜剧。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.shobserver.com\&sz=32)
+
+shobserver.com
+
+
+
+### **值得讨论的局限**
+
+我认为有三个问题值得认真看待：
+
+**第一，真实历史与商业电影之间的距离。**
+
+影片借用了伊拉克战争和真实华人餐馆的经历，但人物关系、故事发展和情节高潮经过戏剧化处理。
+
+电影中的虚构城市和人物不能代替真实的伊拉克历史。
+
+**第二，战争的复杂政治背景被简化了。**
+
+2003年伊拉克战争涉及美国、英国、伊拉克政府、不同政治与宗教力量，以及之后长期的社会动荡。
+
+影片主要从中国人的生活视角展开，并不承担完整解释伊拉克战争历史和政治责任的任务。
+
+因此，它适合用来理解普通人的战争经历，不适合单独作为研究伊拉克战争的历史教材。
+
+**第三，当地人物是否拥有足够的主体性？**
+
+影片希望表达跨文化理解，但观众仍然可以进一步追问：当地人物是否拥有自己的声音、生活目标和复杂性？他们是独立的人，还是主要作为中国主人公成长的推动力量？
+
+这是跨文化电影创作中值得持续讨论的问题。
+
+中国电影艺术研究中心的文章也从反战修辞和叙事策略角度分析了影片，指出它通过厨房与战场的空间对照，将观众的注意力从军事冲突转向普通人的生活。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.cfa.org.cn\&sz=32)
+
+cfa.org.cn+1
+
+
+
+## **五、票房、国际传播与社会影响**
+
+## **影片市场表现**
+
+# **23.85亿**
+
+人民币，出品公司2026年第三季度报告披露的票房
+
+# **8.7**
+
+豆瓣上映期间媒体报道的评分，评分会变化
+
+票房数据来源：儒意电影娱乐2026年第三季度报告；评分来源：2026年10月媒体报道。
+
+[image](https://www.google.com/s2/favicons?domain=https://static.cninfo.com.cn\&sz=32)
+
+CNINFO+1
+
+
+
+### **1. 中国电影工业的意义**
+
+影片的商业成功说明，现实题材并不必然意味着小众市场。
+
+如果人物塑造、故事节奏、类型元素和情感表达足够成熟，现实题材也能够获得大规模观众。
+
+它延续了文牧野从《我不是药神》《奇迹·笨小孩》以来的创作方向：从普通人的处境进入更大的社会问题。
+
+### **2. 国际传播：从中国人的视角讲中东故事**
+
+影片使用的英文片名是：
+
+*Once Upon a Time in the Middle East*
+
+它已在中国香港、澳门、澳大利亚、新西兰、马来西亚、新加坡、日本等市场发行。2026年10月7日，片方宣布该片将代表中国内地角逐第99届奥斯卡最佳国际影片。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.chinanews.com\&sz=32)
+
+中国新闻网+1
+
+
+
+这里必须区分：
+
+- **代表中国内地选送参赛**：已经确定。
+- **进入奥斯卡最终提名名单**：不能由选送资格直接推定。
+- **获得奥斯卡奖**：更不是已经发生的事实。
+
+截至2026年12月12日，不能把它称为奥斯卡提名影片或获奖影片。
+
+### **3. 对中国海外华人形象的影响**
+
+过去影视作品中的海外华人形象，常常集中在移民、商人、留学生或侨民。
+
+这部电影把一个更复杂的问题放到银幕上：
+
+当中国人走向世界，他们不再只是中国国内社会的旁观者，也会成为其他国家历史变化的亲历者。
+
+他们可能是商人、劳动者、家庭成员，也可能在特殊时刻承担帮助他人的责任。
+
+### **4. 对反战讨论的意义**
+
+影片传递的一个重要观点是：
+
+**战争没有真正的局外人。**
+
+即使一个人不参与政治、不加入军队、不关心国际冲突，战争仍然可能改变他的家庭、事业和人生。
+
+这让反战主题从抽象的政治立场变成具体的个人经验。
+
+## **六、延伸观看与阅读：把电影放进真实历史中**
+
+如果想进一步理解影片，我推荐以下几部作品：
+
+[The Hurt Locker — Jonathan Olley](https://images.openai.com/static-rsc-4/eWnH3NB18mdT08qCNPZj1cqVUveDUrcLPPb2JXFrwY6ag03cc50xQpB-I0wMqC8rk9sFs18iK2r4pFK_34_MWM5jKV4IfbXQa99c9mlbDR2MvPYrSWXNglqbtX9ZV2wmB5blgmZzz54HDGZCqY2d2OyAcRwP_tTUByv0BNuIbXk?purpose=inline)
+
+**电影：《拆弹部队》（The Hurt Locker）**
+
+凯瑟琳·毕格罗执导。通过美国拆弹士兵的视角，呈现伊拉克战争中的心理压力与暴力循环。
+
+[Waltz with Bashir (2008) Movie Poster 1 of 1](https://images.openai.com/static-rsc-4/CuvJ6PUeWQDN7V6ylswFcvaXetGX2hat2y3b6mK12oLtJAZab_Z99R4aP3bGooSzpcHSJ2Mn9DtyjyBArjO1tljhoTKEzN3Xnhr_75Q5WvCubmGDv0b-V-9AZoy8q5QrgFNtfa3kJ0910q_EtNbokpaiWK9hHkyH2yMVJggd8BM?purpose=inline)
+
+**电影：《与巴什尔跳华尔兹》**
+
+以动画纪录片形式探索战争记忆、创伤与个人责任。适合思考战争如何长期留在人的意识中。
+
+[《欢迎来龙餐馆》原型故事：真实故事比银幕荒诞|伊拉克|刘磊|巴格达|作家出版社|沈腾_新浪军事_新浪新闻](https://images.openai.com/static-rsc-4/SpXJmaj13tC8RYViWU7X21GudFukpjLmF-o9Mkbc0JvefOUpGwk1eXGOwLwBG_uzR6796pCUzqQ7VqM5ajW0s7j0IT4pZdp9Shkbtekz8LmLQWwMEWuIgW48Q_JOYhUe4zh28afoux29sqCHeUWPRcKjoZlQz94qIf9GhQWkpTI?purpose=inline)
+
+**纪实文学：《伊拉克，在死神脚下揾钱》**
+
+直接了解影片所参考的中国人在伊拉克经营餐馆的经历，尤其适合对照电影的虚构与现实。
+
+[Zalmaï (Buch) – jpc.de](https://images.openai.com/static-rsc-4/w6zXQBiYDhyI445QvTJGXZNJEA1ftHkZOYusIDDksF51M32mc2Nb0zhg1R3lVJIciQKPYzbzlrnLGsINUGilFyq1lR786MYdi8Gt5UhekGyPlSHfQZffMXzaj0yfu3MO06yDSBeJEcofMLZ_n_6kxNvzKALoO2uXbXrr7hgTEgY?purpose=inline)
+
+**延伸主题：伊拉克战争中的平民与儿童**
+
+可以进一步阅读联合国难民署关于伊拉克流离失所者的资料，理解电影之外战争对当地人的长期影响。
+
+## **七、最后的评价**
+
+我认为《欢迎来龙餐馆》最有价值的地方，不只是它拍出了一家中餐馆如何在战争中生存，而是它提出了一个很朴素、却很深刻的问题：
+
+**当世界失去秩序时，一个普通人还能为别人做些什么？**
+
+徐福最初带着炒锅远赴异国，只想赚钱养家。后来，他发现自己做的饭不仅能换来收入，也能给陌生人带来安全感和希望。
+
+这让电影的主题从“中华美食走向世界”，进一步走向“普通人如何在战争中守护生命”。
+
+**一句话概括：这是一部借中餐馆讲述伊拉克战争背景下普通人命运的现实主义反战电影；它以中国人的海外经历为切口，用一顿饭的温度，反衬战争对生命和日常生活的摧毁。**
+
+我最推荐的观影方式是：先看电影，再读《伊拉克，在死神脚下揾钱》，最后对照2003年伊拉克战争的历史资料。这样既能欣赏电影的艺术加工，也不会把艺术叙事误当成完整历史。
 
 ## Z026/05/16（六）
 
