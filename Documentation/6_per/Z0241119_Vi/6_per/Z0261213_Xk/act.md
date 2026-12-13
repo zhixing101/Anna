@@ -2,11 +2,7 @@
 
 ### Q：照片中的人都是谁，照片背景和作者，1949老蒋撤离到台北时，妻子没在身边，有什么故事，历史怎么解读，评价影响
 
-![张学良](images/zhang-xueliang.jpg)
-
-![杨虎城](images/yang-hucheng.jpg)
-
-![蒋介石](images/chiang-kai-shek.jpg)
+![历史人](1_tim/Screenshot_2026-12-13-10-54-28-19_f9ee0578fe1cc94de7482bd41accb329.jpg)
 
 ### A：GPT
 
