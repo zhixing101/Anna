@@ -1,3 +1,820 @@
+## Z026/12/23（二）
+
+### Q：有一个绘制人大脑的网站，像集成电路一样绘制人脑，神经分布和功能，结合眼耳鼻舌手，为了找到绿内障病因和治疗方法，给一条研学路线，看哪些书，论文，实验等
+
+### A：GPT
+
+你描述的这个方向很有意思：**把人脑看成一块极其复杂的生物集成电路（biological circuit），把神经元看成元件、突触看成连接、神经通路看成信号线路，再把视觉、听觉、嗅觉、味觉和触觉放在同一张功能网络图上。**
+
+如果把研学目标聚焦在青光眼（Glaucoma），我建议不要只研究眼球，而是沿着一条完整的信号链学习：
+
+**眼球接收光线 → 视网膜编码 → 视神经传输 → 丘脑外侧膝状体中继 → 大脑视觉皮层处理 → 视觉感知。**
+
+青光眼的核心问题是视网膜神经节细胞及其轴突逐渐受损，造成视神经损害和视野缺失。眼压是重要的可干预危险因素，但青光眼并不只是“眼压高”；视神经头、血流、组织结构、神经退行性变化等也参与其中。研究路线应该同时覆盖眼科、神经科学、计算神经科学和临床试验。
+
+## **1. 你说的网站，最可能是这几个**
+
+我查到几个非常接近你描述的项目。其中我认为最值得先看的，是 **Kymata Atlas** 和 **EBRAINS Human Brain Atlas**。
+
+[Brain Simulation Section: Educational Brain Atlas released on Human Brain Project Collab platform](https://images.openai.com/static-rsc-4/46s0vu-609NL8GLmdXqT4zxCm-nbol91IdgFlP-If7oLpOS7zkNb-YpNj-pux8w6AKJH6RLcwt5QDg3G-yheh78gGRHqbT3QTCXGi6vKyxaXw3yVd4jv-0jLRXBaTZ0RZmDw7__N4tRYM9CSyG8LBzhvhnGKvaPlDaO76b-8a5Q?purpose=inline)
+
+最接近你的描述
+
+**Kymata Atlas**
+
+[进入 Kymata Atlas](https://kymata.org/research/brain-mapping?utm_source=chatgpt.com)
+
+它关注的不是单纯的大脑解剖，而是信息从感觉器官进入神经系统后，经过哪些数学和神经处理，最后形成感知、行动和认知。
+
+它把视觉、听觉、触觉等信息处理过程放在同一个框架下研究。特别适合你说的“眼耳鼻舌手—神经—大脑功能”。
+
+[Multilevel brain atlases provide tools for better diagnosis](https://images.openai.com/static-rsc-4/1cmBnc3-B3vJ7Qy3JKwtJ92oHZN61CNm1fqbX8ax9ZJzZOQ9M9JvJCCYxL35Rx02YeYWiUbdS4jEOKQkmJ4Q9P8llSjXebpZkc4kVPqpVSJfVdxlm4h0CFnRmpCWjKEFjJJy0CDzmBLltMbduHGp6j84NS9fQcEqS85od0JU4yE?purpose=inline)
+
+最适合研究神经分布
+
+**EBRAINS Human Brain Atlas**
+
+[进入三维人脑图谱](https://ebrains.eu/data-tools-services/brain-atlases/human-brain?utm_source=chatgpt.com)
+
+可以查看脑区、神经纤维束、细胞结构和功能连接。它还把宏观脑区与微观细胞结构联系起来。
+
+可以把它理解为人脑的三维工程图纸。
+
+[image](https://www.google.com/s2/favicons?domain=https://ebrains.eu\&sz=32)
+
+EBRAINS+1
+
+
+
+[Hirnforschung: Weit verzweigt - Spektrum der Wissenschaft](https://images.openai.com/static-rsc-4/Fuw5_Ey9cHv3ihle8iOTVetL8CP-yKKiuH0o8AluQqLkyFJbQ7NU71lk5mZvyNTfqGnK96NXdpKv5JlniBBdt5yCpr2rsEJ4q7clNlhKG2rRtHLWm0zr6Yykwoq9aRmeYQV7rGDUaGde8PV-MS5ZR0x0fwzYlfwR9jDWl4ZYfKc?purpose=inline)
+
+**Allen Brain Map**
+
+[进入 Allen Brain Map](https://brain-map.org/?utm_source=chatgpt.com)
+
+这个项目更像大脑的元件库和连接数据库：神经细胞分类、基因表达、神经连接、实验数据等。
+
+特别适合进一步研究视网膜神经节细胞、神经元和神经回路。
+
+[image](https://www.google.com/s2/favicons?domain=https://alleninstitute.org\&sz=32)
+
+Allen Institute+1
+
+
+
+[The Scalable Brain Atlas: Instant Web-Based Access to Public Brain Atlases and Related Content | Neuroinformatics | Springer Nature Link](https://images.openai.com/static-rsc-4/k5LRi8NAhtR76FJtp-ZpzK-7XedUVvX7M7Kf6gLB6SAkIR-t_ONASTE7mow0utTdLhc86qdoXVdmEugGTs34lVLCc23zdiXUVsH-PB6-YC99_CjrFs0Ft0sKzsze7e3gU3HZR44T9iBdrqItIJQjK6JpuEqeMyMDZBP6I8613Z4?purpose=inline)
+
+**Scalable Brain Atlas**
+
+[进入 Scalable Brain Atlas](https://scalablebrainatlas.incf.org/?utm_source=chatgpt.com)
+
+支持多种公开脑图谱，可查看二维切片、三维结构和不同物种脑区。适合比较人、猴、鼠的神经系统。
+
+\*\*我的建议：\*\*先用 Kymata 理解信息如何流动，再用 EBRAINS 看线路在大脑什么位置，最后用 Allen 查神经细胞和实验数据。
+
+这三者结合起来，才比较接近你所说的“像集成电路一样绘制人脑”。
+
+## **2. 把人脑绘制成一张生物电路图**
+
+可以先建立这样一个模型：
+
+## **人体感觉系统 → 中枢神经系统**
+
+概念性结构图，并非所有感觉通路都经过相同的中继站。
+
+# **👁️**
+
+**视觉**
+
+视网膜、视神经
+
+# **👂**
+
+**听觉**
+
+耳蜗、听神经
+
+# **👃**
+
+**嗅觉**
+
+嗅上皮、嗅球
+
+# **👅**
+
+**味觉**
+
+味蕾、脑干通路
+
+# **✋**
+
+**触觉、温度、痛觉与本体感觉**
+
+皮肤、肌肉、关节、脊髓
+
+**神经系统的信息传输与处理**
+
+神经元 → 轴突 → 突触 → 神经网络 → 中继核团
+
+**大脑皮层及相关功能网络**
+
+视觉、听觉、语言、空间、记忆、运动、注意
+
+这里有一个关键区别：五种感觉并不是五根完全相同的电线。
+
+- 视觉信号主要经过视网膜、视神经、视交叉、外侧膝状体，再到初级视觉皮层。
+- 听觉信号经过耳蜗、脑干听觉核团、下丘、内侧膝状体，再到听觉皮层。
+- 嗅觉有一条比较特殊的通路，初级嗅觉皮层不需要像其他感觉那样先经过丘脑中继。
+- 味觉主要经过脑干孤束核、丘脑，再到味觉皮层。
+- 触觉有多条通路，精细触觉、本体感觉和痛温觉的传输方式不同。
+
+**青光眼特别值得研究的地方是：眼睛并不只是一个光学器官，视网膜本身就是中枢神经系统的一部分。**
+
+视网膜神经节细胞（Retinal Ganglion Cells，RGCs）是视觉输出的关键神经元。它们的轴突汇集形成视神经，把视觉信号传向大脑。
+
+## **3. 青光眼的真正研究对象：从眼压到神经细胞死亡**
+
+[Glaucomatous Optic Neuropathy (GON)-Associated Neurodegenerative Changes | BioRender Science Templates](https://images.openai.com/static-rsc-4/CM9tPnfN0DFcHouSQZ6n3ipyq7aNr9uI1TiUMuCoEqgI0gsgdYgDbHaXUbt-Ryt-mx4-r-amoZh1zD37VoEdoBo5a9V1zbqcB5rJXC6rNMt2_h7-1w29JxslXL3sMqtft9AXbbvSGuvd7tBxensobHzFImpl6CTEq10moWwkQxE?purpose=inline)
+
+[Frontiers | Beyond vision loss: the impact of glaucoma on the brain](https://images.openai.com/static-rsc-4/ArYO0XVZoOwSsH5NMShOaaGrUXbOZdVJ3Xylo8qLpIIucqjAbm2aiaY4Ffpx1UT9b9yJne3BTpjaNj7c2EQOflJG_Tl-_a4FUT0s_wABWn-gc76qOQL2Ae_6ciLjUMRBnBb3qlawDswhuT8k9wpM5JjZiaKxICUHV3Z_OhhK8gY?purpose=inline)
+
+[Optical coherence tomography segmentation reveals ganglion cell layer pathology after optic neuritis - PMC](https://images.openai.com/static-rsc-4/-cJjiGgPCjYkamKanAn8fBVdbQEQAInee-tzR3-Etw74yY5uaEDvW-nIGvjG63IB4kmoU9voqMufW3qjNVyAZeh7liJXfxB8MANxxUk4LAgMiHoYEu2Sbr6cehClKS6pVX97JhgNlFhYSC8hJeAg0hGJmRPcP0E56Rx-kIdEQ0A?purpose=inline)
+
+[File:Human visual pathway.svg - Wikimedia Commons](https://images.openai.com/static-rsc-4/HNrAQXW-oXAYh6iCb20fqx1XUZw1m4tQfXDGNlKF_j57Khb9xSSzm3dPEsA-IUebUhnuc8IqV6IIJA3ecA6AU1PUIJYoPOsaxTAF9watWjZ3BsuNlynQK9j61huVGp7RZ6Q8s0pY-yQm8aWJLlg3qWlprildtnnuoZH8mWiW0IU?purpose=inline)
+
+[Primary open-angle glaucoma | Nature Reviews Disease Primers](https://images.openai.com/static-rsc-4/WPT7uCcRcdb8zQtVvT4S_AHjd2l28yDKRWeUeFWcNC2bNDeoAzdz22rjjbHLQqLiRuqwonlWt68EepJvIeNLl2iwlsZ_N6G8_XFLuucIpOGnR7eBv4XrMWy5pbhKrNi8Cby6hRNxBfLhxkUxr3hGXvQCC3l3jTXX-ALRj2d-Gpk?purpose=inline)
+
+[未来を話そう！研究紹介｜視覚病態プロジェクト｜原田高幸 プロジェクトリーダー｜東京都医学総合研究所](https://images.openai.com/static-rsc-4/mVtXfM7AwjvSqfighiISTQUCWe5v1XO5ZOm2hFDBexVDB0E0fQ3XWaE6DQTsQFZaaT4TsNq4My3rEusF7_bs7oOZuEmhdXbgH69w6y_yCMt2VLzrW6R36_Z7sEUV68O7hGbStoMp5-cHYJnN6qhZsMzH6Oz0c7Zjtrl5-Qz8yms?purpose=inline)
+
+[MOG35 − 55-induced EAE model of optic nerve inflammation compared to MS, MOGAD and NMOSD related subtypes of human optic neuritis | Journal of Neuroinflammation | Springer Nature Link](https://images.openai.com/static-rsc-4/ThkOMDwC0zNyTkPz9LBO_BDIL9Idtx06o09bjskeWejpL_aPq5Tt8qxPBYp_ny-apnyOQl9JYkM4gcymCQtpM9QCqA0xc28diiUABRvCWDOdr4YYsDGQ4cFbNYpwAu9WMg3E2uSjQiSC5R65BRHgG0kcEbD_go9OZ3D73e3mObU?purpose=inline)
+
+[Matrix Metalloproteinases and Glaucoma](https://images.openai.com/static-rsc-4/5r8RAw-ivQBYQ2T8Oivuv9WgqEZcDarzyzCeoSWCiUP9wm7pvWjsHPUviYjUjsDhOC_cQb5Qmf7V-rcNJMDdJQKTfEckq4Euzeyx9MGbLLnr0hhBMjsKEBNPgYfD2U3nlEIfr3vI9OhYSp-KViHFzpGxEuyY1j2DOFApQ_owdJI?purpose=inline)
+
+[緑内障 | 八王子みなみ野 | 視力検査 散瞳検査 眼圧検査 | よしこ眼科クリニック](https://images.openai.com/static-rsc-4/xDxoEODVyfY7bDhS_JG2rSUMNCyNp4ZAba5Lj4p71A-B3DDozO9u2ZOmmi8karwLwc0X1I60UVmNr6UacDFKqPHRE3FT23R4ZjMncDC7ga8a2Y4WgpzA1_ajpAH52G_E6crhM68OuFnHJYyutdpLabuFIA-BcBhLuhUSqjyITWI?purpose=inline)
+
+[Contact Lens as Drug Delivery System for Glaucoma Treatment: A Review](https://images.openai.com/static-rsc-4/LIFfGDI8A1BADt5NK_nfWUcrus5VtEJjhgCYQLkFYWBOmAKPmDPc-JPUdg_nobuK4TUDTaL293-o1fyPlJlrweJaj_fdvuaElftGbkoQignLke220mlpl6XlckfKjdBfpippMG2X2rnHyarjZD_ap-H0zPPgNF7-qjdqFCPepuk?purpose=inline)
+
+[Nasal displacement of retinal vessels on the optic disc in glaucoma associated with a nasally angled passage through lamina cribrosa | Scientific Reports](https://images.openai.com/static-rsc-4/0qQDEGHu4-tVOwKaS9_tnerkKL62o7iQ3kJHMrM832PqhXVY7Mj-yKFFZWxFlcdakBciB6wgy8fSWR9keiLV6S4IVOIiqvdXNiNPwLjFWkpI3XGY0PKxr0eEqp2HUdrX7aPfcSxzheVUcXPD934z1veZQPeZ3-gj8Xfn6mE2JmQ?purpose=inline)
+
+[Role of Glucocorticoids and Glucocorticoid Receptors in Glaucoma Pathogenesis | MDPI](https://images.openai.com/static-rsc-4/VAQL3TwEvorAkBTnHmDicIkntvoDz0FgA-rIIAC9NLjMFb0bWC8TRcDmxStMQOOCnEDVOKFJlqkOsT0nov7Vea_BBGU4BFxPInofbm7c9DPlBzpzXnaiW2OCflCCMsqTLSK7ZO9pVyDB4ss40P3qMQ0mM-s48ycZ3A6qISrApM0?purpose=inline)
+
+我建议把研究重点从“眼压为什么高”进一步扩展到：
+
+**为什么视网膜神经节细胞会受损？为什么它的轴突会退化？能不能保护它，甚至恢复已经损伤的视觉通路？**
+
+### **3.1 青光眼的神经损伤链条**
+
+| 环节   | 主要结构                | 研究问题              |
+| ---- | ------------------- | ----------------- |
+| 眼内压力 | 房水循环、房角、小梁网         | 房水排出是否受阻？         |
+| 视神经头 | 筛板（Lamina Cribrosa） | 机械压力如何损伤轴突？       |
+| 视网膜  | 神经节细胞 RGC           | 为什么细胞逐渐死亡？        |
+| 细胞内部 | 线粒体、钙离子、细胞骨架        | 能量代谢和细胞信号如何改变？    |
+| 神经轴突 | 视神经                 | 轴突运输是否中断？         |
+| 大脑   | 外侧膝状体、视觉皮层          | 眼部输入减少后，大脑网络如何变化？ |
+
+### **3.2 六个值得追踪的科学问题**
+
+01
+
+**机械损伤**
+
+眼压升高后，筛板和视神经头受到怎样的机械应力？为什么有些人的眼压不特别高，也会发生青光眼？
+
+02
+
+**线粒体与能量代谢**
+
+神经节细胞需要大量能量维持长轴突的信号传输。线粒体功能障碍是否使它们更容易死亡？
+
+03
+
+**轴突运输与神经营养因子**
+
+BDNF、TrkB 等信号如何支持神经元存活？眼球和大脑之间的营养信号是否被阻断？
+
+04
+
+**神经炎症与胶质细胞**
+
+小胶质细胞、星形胶质细胞和 Müller 胶质细胞如何影响神经节细胞的生存？
+
+05
+
+**遗传与个体差异**
+
+MYOC 等基因与青光眼的关系是什么？为什么不同患者的进展速度差异很大？
+
+06
+
+**神经保护与再生**
+
+能否保护剩余神经元、恢复轴突运输，或者通过干细胞、基因治疗重建神经连接？
+
+美国国家眼科研究所（NEI）的视网膜神经节细胞研究项目，正是围绕基因、细胞生存、神经轴突和神经保护展开的。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nei.nih.gov\&sz=32)
+
+National Eye Institute+1
+
+
+
+## **4. 研学路线：从入门到能够读懂科研论文**
+
+我建议安排一个 **12周、每周5—7小时** 的自学计划。不是要把自己培养成眼科医生，而是逐渐建立一套能够阅读研究论文、理解实验设计、评价治疗证据的知识体系。
+
+## **第一阶段：建立神经科学地图**
+
+第1—2周
+
+**目标：看懂大脑的线路图**
+
+学习内容：
+
+- 神经元、轴突、突触、动作电位。
+- 五种感觉的输入和处理。
+- 视觉皮层与视神经通路。
+
+主要工具：
+
+- [Kymata Atlas](https://kymata.org/research/brain-mapping?utm_source=chatgpt.com)
+- [EBRAINS 3D Atlas](https://ebrains.eu/data-tools-services/brain-atlases/human-brain?utm_source=chatgpt.com)
+
+产出：自己画出五种感觉的神经信息处理路线，单独标出视觉通路。
+
+## **第二阶段：学习眼球和视网膜**
+
+第3—4周
+
+**目标：理解眼睛怎样把光变成神经信号**
+
+学习内容：
+
+- 角膜、晶状体、虹膜、房水。
+- 房水生成与排出。
+- 视网膜的层次结构。
+- 视杆细胞、视锥细胞、双极细胞、神经节细胞。
+
+重点实验技术：
+
+- OCT：观察视网膜神经纤维层和神经节细胞复合体。
+- 眼底摄影：观察视盘结构。
+- 视网膜电图（ERG）：研究视网膜电活动。
+
+产出：绘制一张视网膜细胞连接图。
+
+## **第三阶段：深入青光眼病理机制**
+
+第5—7周
+
+**目标：理解神经损伤发生的原因**
+
+学习内容：
+
+- 筛板机械应力。
+- 轴突运输障碍。
+- 线粒体能量代谢。
+- 氧化应激、钙离子稳态。
+- 神经炎症和细胞凋亡。
+- MYOC 等遗传因素。
+
+重点实验：
+
+- 视网膜神经节细胞培养。
+- 动物眼压升高模型。
+- RGC 存活率和轴突损伤分析。
+- OCT 与视野变化的纵向比较。
+
+产出：绘制一张青光眼神经损伤机制图。
+
+## **第四阶段：研究治疗与神经保护**
+
+第8—10周
+
+**目标：区分已经证实的治疗和实验性治疗**
+
+学习内容：
+
+- 药物降低眼压。
+- 激光小梁成形术。
+- MIGS、滤过手术等。
+- 神经保护药物。
+- 干细胞、基因治疗、轴突再生。
+
+产出：制作一张治疗技术比较表，标记临床证据等级。
+
+## **第五阶段：阅读论文与建立研究问题**
+
+第11—12周
+
+**目标：能够独立分析一个研究方向**
+
+学习内容：
+
+- 随机对照试验与动物实验的区别。
+- 样本量、对照组、终点指标。
+- 统计显著性与临床意义。
+- 研究结果能否推广到人类患者。
+
+产出：写一篇约2000字的研究综述，题目可以是：
+
+*青光眼中视网膜神经节细胞损伤的机制及神经保护治疗进展。*
+
+## **5. 推荐书籍：先读什么，后读什么？**
+
+我把书分成三个层次。不要一开始就啃最厚的医学教材。
+
+["Principles of Neural Science, Sixth Edition" auf Englisch kaufen](https://images.openai.com/static-rsc-4/EGEo-cLs8XejiC03i7AzkFHUwQZKrbOkDC1Q39G_FqJxtLGN08TzpFuE-MypV8nQ0EV3qWzwPctybt_R_Ks-FA-upIsuKB45-ocHrkz8KiIpcFEZCTNi3czlfE7Tmeh-stQ5OVGz9mwBRe9Tu7Rfuyftp6wcI8pJT0HVQ8Ckz00?purpose=inline)
+
+**1. Principles of Neural Science**
+
+Eric Kandel 等，神经科学第六版，2021。
+
+基础核心教材
+
+重点读：神经元、突触、感觉编码、视觉、听觉、嗅觉和神经系统疾病。
+
+[出版社介绍与版本信息](https://www.mheducation.com/highered/mhp/product/principles-neural-science-sixth-edition.html?utm_source=chatgpt.com)
+
+[The Glaucoma Book | PDF | Glaucoma | Ophthalmology](https://images.openai.com/static-rsc-4/WUoyvhTkGGM9SUmp8Xtp8apNUDdpnl3-m0ZVI0yR5MrkOC1lBfWm-9Xk7tnXWIeCUwU2ke4Qk4hwWhupoHUQLwYKFz6BkfYBK-noNzYD_FLdb_sMc-zeEuwtEEF-zxyltdITW68KWBu7-lUaHMzSJE__fUNmqV8eQAFDDYFpDCc?purpose=inline)
+
+**2. The Glaucoma Book**
+
+Paul N. Schacknow、John R. Samples 主编，2010。
+
+青光眼专业教材
+
+涵盖发病机制、眼压、视神经、药物、激光、手术和遗传等内容。年代较早，适合建立知识框架，治疗新进展要另查论文。
+
+[Springer 图书页面](https://link.springer.com/book/10.1007/978-0-387-76700-0?utm_source=chatgpt.com)
+
+[Modern System of Ophthalmology: Principles and Practice of Glaucoma](https://images.openai.com/static-rsc-4/D1_Y46JSHEOxv3A21oJJYOZAqlxWLrT_N0BvUcuETG5zXnOlZS1KSfCzhP7KqFQublZqedGlU0ZBy2TCd8azDvi9OmIPrvGkyJij7R-L2TGWVp9PMX-Paif6g53ptccoxtx4B0uOqu9KRZePWT1yIfMv4RMHMIFaxHDSc4M02SM?purpose=inline)
+
+**3. Glaucoma**
+
+Parul Ichhpujani 主编，2019。
+
+较短的青光眼专业读物
+
+包含发病机制、结构与功能检查、药物、激光、手术及未来治疗方向。
+
+[Springer 图书页面](https://link.springer.com/book/10.1007/978-981-13-8457-8?utm_source=chatgpt.com)
+
+如果只选两本，我会先读 Kandel 的神经科学相关章节，再读 Ichhpujani 的青光眼教材。
+
+## **6. 重点论文：建议按这个顺序阅读**
+
+这里我特别挑选了机制综述、官方研究项目和近期研究，尽量让你从基础知识逐渐进入前沿。
+
+第一篇：先读这篇
+
+**Neuroprotection in glaucoma: Mechanisms beyond intraocular pressure lowering**
+
+2023，*Molecular Aspects of Medicine*。
+
+这篇论文讨论眼压以外的神经损伤机制，包括线粒体、轴突运输、细胞凋亡、自噬、神经炎症等。
+
+[PubMed 阅读论文](https://pubmed.ncbi.nlm.nih.gov/37331129/?utm_source=chatgpt.com)
+
+**The molecular mechanisms underlying retinal ganglion cell apoptosis and optic nerve regeneration in glaucoma**
+
+2025，*International Journal of Molecular Medicine*。
+
+重点是神经节细胞凋亡、视神经损伤和再生机制。
+
+[PubMed 阅读论文](https://pubmed.ncbi.nlm.nih.gov/39950327/?utm_source=chatgpt.com)
+
+**Glaucomatous retinal ganglion cells: death and protection**
+
+2025，*International Journal of Ophthalmology*。
+
+对神经营养因子、线粒体、轴突运输、钙离子稳态和细胞死亡机制进行了总结。
+
+[PubMed 阅读论文](https://pubmed.ncbi.nlm.nih.gov/39829615/?utm_source=chatgpt.com)
+
+2026年最新综述
+
+**Retinal neuroprotection in glaucoma: from molecular vulnerability to novel and repurposed therapeutics, targeted delivery, and biomarker-guided trials**
+
+2026年11月发表。
+
+这篇尤其值得读，因为它不仅讲机制，还尝试建立从“损伤机制—干预手段—生物标志物—临床试验”的完整研究框架。
+
+讨论了代谢、线粒体、炎症、血管、神经营养和药物递送等方向。作者特别强调：许多候选机制仍是研究假设，并不是已经证实的患者分型。
+
+[免费阅读全文（PMC）](https://pmc.ncbi.nlm.nih.gov/articles/PMC13834863/?utm_source=chatgpt.com)。
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PMC
+
+
+
+**Targeted Neuroprotection of Retinal Ganglion Cells Via AAV2-hSyn-NGF Gene Therapy in Glaucoma Models**
+
+2025，*Investigative Ophthalmology & Visual Science*。
+
+这篇是具体实验研究：利用 AAV2 病毒载体把神经生长因子 NGF 递送到视网膜神经节细胞，在多种青光眼动物模型中观察神经保护效果。
+
+[阅读论文](https://pubmed.ncbi.nlm.nih.gov/40244606/?utm_source=chatgpt.com)
+
+**The 5-HT1A receptor antagonist WAY-100635 maleate promotes retinal ganglion cell differentiation and protects the retino-visual circuits**
+
+2026年论文。
+
+研究人源干细胞衍生的视网膜神经节细胞，以及小鼠青光眼模型中的代谢和神经保护。这是很新的基础研究，不能据此认为该药已经能治疗人类青光眼。
+
+[阅读论文全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13128942/?utm_source=chatgpt.com)
+
+### **目前研究到什么程度了？**
+
+这里要特别注意临床证据的层次：
+
+| 研究方向           | 当前认识                       |
+| -------------- | -------------------------- |
+| 降低眼压           | 目前有明确临床证据的疾病进展干预手段         |
+| 神经保护           | 研究非常活跃，但尚未形成普遍获批的直接保护RGC治疗 |
+| CNTF 神经营养      | 有早期人体安全性和可行性研究             |
+| 烟酰胺等代谢干预       | 有初步功能信号，仍需更强临床证据           |
+| 美金刚（Memantine） | Ⅲ期试验未证实疗效                  |
+| 基因治疗、干细胞       | 有动物和早期研究，距离常规临床治疗仍有距离      |
+
+这些证据等级在2026年的综述中有明确区分。
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PMC+1
+
+
+
+## **7. 实验怎么做？从观察到真正的科研实验**
+
+我建议把实验分为三层，而不是直接尝试做药物或细胞实验。
+
+**A. 第一层：可在家完成的学习型实验**
+
+[緑内障と視野検査6　ハンフリー　結果の見方1 | りすのうろ　出張所](https://images.openai.com/static-rsc-4/9vNMyVSy6Cmu6-QNv2ulOk1CnXhd0KFbajfA9AMnmbq8DCDwI0gX_8JXkMWdcEfUqxTleSi-uuEa4dvj5wmsVuOmX6WjWrPF2g3OFpu7aPEKQili-quUTrshPEr8B9uLv871Yh5Mv8eFWDzEId0BxFq2tgs_YcUdc1IqW6PKho0?purpose=inline)
+
+**视野数据观察**
+
+学习 Humphrey 视野报告中的 MD、PSD、VFI、可靠性指标，理解视野缺损与视觉通路之间的关系。
+
+不要用网络视野小游戏代替医院检查。
+
+[讓眼睛維持綠燈狀態，享受美好視界 - 最新訊息-青光眼關懷協會](https://images.openai.com/static-rsc-4/1tViuXK5Gfi4goUvGgg7nnj6vAz_btpihTya3UwSf33rhlUUJk1Fpbl5Tuc6yccQQZNSXutPNQz8wol8OAPPl9Cik0MIhcQTf43df7FCY0VRyhUrw8SdPprPGaJVMcsvrJVli-mnLMOlQqyjE392kiB8UWS_efJPrfOk4CsTl5s?purpose=inline)
+
+**OCT 图像分析**
+
+学习 RNFL（视网膜神经纤维层）、GCC（神经节细胞复合体）和视盘结构，了解结构性变化是否与视野变化相符。
+
+[Healthy Vision - More Than Seeing 20/20](https://images.openai.com/static-rsc-4/KbNz0hHfT270UZqIMiPRVdxp_VS3FL1JvPOcdNCYQrjh4IRLJmqhRGt0d9KIFwdaxdRkiaq4VoxNhimV_Tjo-S87pgnsBHzv6V-bKLiulGTd0-PT9y1j_oIId4Nu_5fWg_D0PfmXv9oXjbqDtu21XDE5ZkEaSgIykvTnXr9P8eM?purpose=inline)
+
+**视觉通路建模**
+
+用 Kymata 和 EBRAINS 建立视网膜至视觉皮层的连接图，再标记青光眼可能影响的部位。
+
+**B. 第二层：大学或实验室的基础实验**
+
+- 视网膜神经节细胞培养和存活率分析。
+- 高眼压动物模型与正常对照组比较。
+- 免疫荧光检测 RGC 标记物，例如 RBPMS。
+- 线粒体功能、ATP、活性氧（ROS）检测。
+- 轴突运输和神经营养因子信号检测。
+
+这些需要实验室、伦理审批和专业人员操作，不适合自行在家尝试。
+
+**C. 第三层：真正的转化医学研究**
+
+一个完整的研究设计可以是：
+
+**研究问题：一种候选神经保护方法能否减慢RGC退化？**
+
+1. 建立青光眼模型与对照组。
+2. 测量眼压、OCT、视网膜电活动和视神经结构。
+3. 检测RGC数量、轴突损伤和线粒体功能。
+4. 施加候选干预，并设置适当的对照。
+5. 进行长期随访，观察结构和功能是否得到保护。
+6. 在独立模型中重复验证，再考虑人体临床试验。
+
+## **8. 如何把研究真正转化成自己的医疗决策？**
+
+如果最终目的是寻找更好的治疗方案，科学研究和临床检查必须连接起来。
+
+青光眼的治疗不能只看一次眼压数字。需要结合病型、视神经结构、视野进展速度、眼压波动和其他危险因素。
+
+可以把下面这份清单带去眼科，与医生讨论：
+
+| 检查             | 需要回答的问题           |
+| -------------- | ----------------- |
+| 眼压测量及必要时日间眼压曲线 | 眼压是否稳定？           |
+| 房角镜检查          | 属于开角型还是闭角型？       |
+| 角膜中央厚度         | 眼压测量如何解释？         |
+| OCT RNFL / GCC | 神经纤维和神经节细胞是否持续变薄？ |
+| Humphrey 视野    | 功能损失的位置和进展速度如何？   |
+| 视盘检查、眼底摄影      | 视神经头有无进行性变化？      |
+| 必要时 OCTA       | 视盘和黄斑微血管是否存在异常？   |
+| 家族史及必要时遗传咨询    | 是否有遗传因素需要考虑？      |
+
+美国眼科学会的青光眼初诊评估也包括眼压、房角镜、视神经、RNFL、中央角膜厚度和视野检查。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.aao.org\&sz=32)
+
+American Academy of Ophthalmology
+
+
+
+\*\*一个重要提醒：\*\*不要因为研究神经保护，就自行停用降眼压药、改用高剂量营养补充剂，或推迟激光和手术评估。眼压控制仍是当前临床上最有确切证据的治疗基础。视野已经损失的部分，通常不能简单靠神经刺激或训练恢复。
+
+## **9. 我建议把这个项目命名为：Glaucoma Connectome Study**
+
+# **Glaucoma Connectome Study**
+
+## 从眼睛到大脑：探索视觉神经网络与青光眼
+
+[You Actually See With Your Brain, Not Your Eyes](https://images.openai.com/static-rsc-4/JJE2NPX2IP-CRq7LElSC7TydLnOkUXAHpkfasvwZY8GeaPBTFH5LfHS56Ub2M0hFPde7AddsOcV1byMpb-tlMW4ZIpJK_h4HFjvDqFmvg1ssWdd6fLzrnxchbNtK_eKbm4rqrN6rXGgvByaGt5SfDkvr2lrjS11mbraQnVA7cG4?purpose=inline)
+
+[lodpost.com](https://lodpost.com/you-actually-see-with-your-brain-not-your-eyes-25684?utm_source=chatgpt.com)
+
+**项目的四个核心模块**
+
+**01 结构地图**
+
+眼球、视网膜、视神经、视觉皮层
+
+**02 神经线路**
+
+RGC、轴突、突触、神经连接
+
+**03 病理机制**
+
+眼压、线粒体、炎症、遗传
+
+**04 治疗探索**
+
+药物、激光、手术、神经保护、再生
+
+**最终成果：**
+
+1. 一张可交互的视觉神经通路图。
+2. 一份青光眼发病机制知识图谱。
+3. 一份科研论文与实验数据库。
+4. 一份临床治疗和前沿研究证据对照表。
+
+## **10. 下一步：先确定你想研究到什么深度**
+
+我建议从一个具体问题开始，而不是一开始就试图解决所有青光眼问题。
+
+**1. 研学的主要目的**
+
+研究自己的病情，同时系统学习青光眼
+
+深入研究青光眼病因与治疗前沿
+
+将神经科学、AI和医学结合，建立知识图谱
+
+将来参与大学或实验室科研项目
+
+**2. 希望达到的学习深度**
+
+科普入门
+
+跨学科自学，能够读懂论文
+
+科研级，能够分析实验和数据
+
+**3. 资料语言**
+
+中文为主，英文论文，日文医疗资料
+
+英文为主
+
+中、英、日三语对照
+
+生成我的详细研学计划
+
+我特别希望你把研究的核心问题放在这里：**青光眼造成的视觉损害，究竟有多少发生在视网膜和视神经，有多少涉及大脑视觉通路？哪些部分可以保护，哪些部分有可能再生？**
+
+这是一个值得长期追踪的神经科学与眼科交叉课题。
+
+### A：Claude chat
+
+我先核实这个网站是哪一个，并查绿内障（青光眼）研究的最新进展，再整理成路线。
+
+先澄清一句：你说的"绿内障"是**青光眼（glaucoma）**，日语写作「緑内障」。而"像集成电路一样画人脑"的那类网站，是**连接组学（connectomics）**的数据门户——我把具体名字列在下面。这两件事能接上，是因为青光眼本质上不是单纯的眼病，而是一条从视网膜一直烧到大脑皮层的神经退行性疾病。
+
+---
+
+## 一、你说的那个网站是哪些
+
+严格意义上"像集成电路一样逐根导线画出来"的，目前**还没有人脑**（人脑有约 860 亿神经元），现有的是这几个：
+
+| 门户 | 对象 | 为什么对你有用 |
+|---|---|---|
+| **MICrONS Explorer**（microns-explorer.org） | 小鼠视皮层 1mm³ | 20 万个皮层细胞、5 亿个突触的 AI 重建，而且同时含连接组与功能成像数据，由 Allen 研究所、普林斯顿、Baylor 联合发布。这是目前最接近"视觉系统电路图"的东西 |
+| **EyeWire Museum**（museum.eyewire.org） | 小鼠视网膜神经节细胞（RGC） | 把约 400 个神经节细胞的致密解剖与生理融合在一起，每个细胞都可交互式 3D 查看并附其视觉反应特性。**RGC 正是青光眼死掉的那种细胞**，这是你的核心入口 |
+| **FlyWire Codex**（codex.flywire.ai） | 果蝇全脑 | 全脑神经连线图，带细胞类型、类别、神经、半谱系和预测的神经递质注释；果蝇视叶的细胞类型间连接规则已被证明是理解果蝇视觉的关键。学"怎么读一张电路图"的最佳教材 |
+| **Allen Brain Atlas / Human Connectome Project** | 人脑（区域级） | 人脑只能做到"区域—纤维束"级别的宏连接组，不是元件级 |
+| **BrainFacts 3D Brain**、**EduCortex** | 人脑（科普级） | 半透明可旋转的 3D 脑，点击即可高亮和分离各部分；EduCortex 用词云把脑区按功能着色，输入"language""face""memory"即可定位。适合入门期建立地图感 |
+
+**眼耳鼻舌手**这条线对应的是五套感觉通路，它们的共同语法是：换能器 → 一级神经元 → 丘脑中继 → 皮层地图。嗅觉是唯一绕过丘脑的"例外电路"，值得单独看。青光眼就发生在视觉这一路的**第二个焊点**上。
+
+---
+
+## 二、青光眼的病因地图（你要攻的靶）
+
+这是整条路线的骨架，建议先把这张图刻进脑子：
+
+**① 眼压与筛板（lamina cribrosa）**
+RGC 轴突丧失源于轴浆运输障碍的观点，最早由 Anderson 和 Hendrickson 在猴眼高眼压模型中观察到，他们确认筛板是首要受损部位。这些中枢神经系统轴突起自神经视网膜内的 RGC 胞体，在神经纤维层中向视盘走行，然后在视盘处急转穿过筛板——损伤的首发部位正是轴突转弯穿过这一区域时的特殊脆弱性。这是"机械/生物力学"派。
+
+**② 眼压不是全部**
+这是全局最关键的一条。很多人多年高眼压却没有任何 RGC 及其轴突的结构或功能丧失；反过来，尽管降眼压，许多青光眼患者即使眼压在正常范围内仍持续进行性视力丧失，因为青光眼是多因素疾病，单靠降眼压无法解决其他损伤 RGC 的因素。在日本这点尤其突出：日本的正常眼压青光眼占比约 92%，是亚洲人种中最高的，而多治见研究显示 40 岁以上人群 5%（每 20 人 1 人）患青光眼，且青光眼至今仍"治不好"，只能靠降眼压延缓进展。
+
+**③ 线粒体与 NAD⁺ 代谢**
+线粒体功能障碍被认为是其中一环——这是过去十年最大的病因转向，也是现在最热的治疗靶点（见下文烟酰胺）。
+
+**④ 轴突先死，胞体后死 / 脱髓鞘更早**
+Calkins 总结多项啮齿类急性高眼压模型研究发现，轴突变性的发生程度是胞体丢失的 2–3 倍；近期研究显示星形胶质细胞与巨噬细胞介导的脱髓鞘在细胞层面先于轴突丢失发生。
+
+**⑤ 病变上传到大脑**
+在青光眼模型中，RGC 凋亡可导致视神经与视束萎缩，并进一步通过跨突触机制引起外侧膝状体（LGN）、视放射和视皮层的变性萎缩；"青光眼是一种累及中枢神经系统损害的广泛神经退行性疾病"这一观点日益受到重视。这就是你"结合大脑电路图"直觉的科学依据——**而且顺逆双向都成立**：逆行跨突触变性指后部视觉通路受损继而引起视网膜变性；顺行跨突触变性指视网膜变性继而引起后部视觉通路变性。
+
+**⑥ 早期诊断的黑洞**
+研究表明至少 25–35% 的 RGC 可能在自动视野检查能发现损害之前就已丢失。这是整个领域最值钱的工程问题。
+
+---
+
+## 三、研学路线（建议 12–18 个月，每阶段 2–3 个月）
+
+### 阶段 0：建立"电路"直觉
+- **书**：Seung《Connectome》（中文版《连接组：造就独一无二的你》）——Seung 的使命是绘制人类"连接组"，即大脑中所有神经元之间的连接模式，他的书部分探讨了这样一张图谱如何揭示被认为源于连线错误的发育障碍。
+- **动手**：在 EyeWire Museum 里挑 5 种不同的 RGC 类型，比较它们的树突分层与光反应；再去 MICrONS Explorer 看 V1 的局部回路。
+- **目标**：能说清"为什么神经电路不能真的当集成电路看"——没有统一时钟、连接权重可变、同一根线既是导线又是计算单元。
+
+### 阶段 1：神经科学与感觉系统基础
+- **书**：Kandel《Principles of Neural Science》（第 6 版）——只精读 Part V 感觉（视、听、嗅、味、体感五章），这正好覆盖你说的"眼耳鼻舌手"。
+- **书**：Purves《Neuroscience》作为更轻的平行读物。
+- **书**：Rodieck《The First Steps in Seeing》——讲视网膜如何编码光，图极好。
+- **实验/练习**：自己画一张五感通路对照表（换能机制、一级神经元、丘脑核团、皮层靶区、是否交叉）。
+
+### 阶段 2：眼科与青光眼临床基础
+- **书**：Kanski《Clinical Ophthalmology》青光眼章节；**Shields' Textbook of Glaucoma**（这一本是青光眼的圣经）。
+- **指南（你在日本，这条最实用）**：日本緑内障学会《緑内障診療ガイドライン》第 5 版，2022 年 2 月 10 日发行，PDF，Minds 已收录公开全文，正文见 日眼会誌 126:85-177, 2022。免费、权威、目录从定义、分类、检查到治疗一条龙。
+- 并行读 **EGS（European Glaucoma Society）Terminology and Guidelines** 与 **AAO Preferred Practice Pattern**，看三地差异。
+- **动手**：找一家眼科做一次完整检查——OCT（RNFL/GCC 厚度）、Humphrey 视野、眼压、房角镜、视盘照相。拿到自己的原始报告，对着指南逐项读懂。这比看十篇论文都有用。
+
+### 阶段 3：病因机制（核心论文清单）
+按这个顺序读：
+
+1. Davis BM, Crawley L, Pahlitzsch M, Javaid F, Cordeiro MF. **"Glaucoma: the retina and beyond."** *Acta Neuropathologica* 2016; DOI 10.1007/s00401-016-1609-2. — 总纲。综述了青光眼中 RGC 与轴突丢失的潜在机制，并以 MRI 评估青光眼脑内改变的技术及脑视觉中枢改变的临床意义作结。
+2. You M, Rong R, Zeng Z, Xia X, Ji D. **"Transneuronal Degeneration in the Brain During Glaucoma."** *Front Aging Neurosci* 2021; DOI 10.3389/fnagi.2021.643685. — 脑端那一半，综述 LGN 与视皮层神经元损伤的现有知识及其可能机制。
+3. **"The role of RGC degeneration in the pathogenesis of glaucoma."** *Int J Biol Sci* 2025;21(1):211-232, doi:10.7150/ijbs.103222 — 整合了 RGC 在青光眼及各种神经退行性疾病中的发病机制现有知识，关键词涵盖轴突运输、轴突变性、神经炎症。最新的一篇总览。
+4. **Iwase A, Suzuki Y, et al. "The prevalence of primary open-angle glaucoma in Japanese: the Tajimi Study."** *Ophthalmology* 2004;111:1641-1648 — 显示日本人 POAG 患病率高于既往估计，且大部分为正常眼压青光眼。流行病学基石。
+5. **Collaborative Normal-Tension Glaucoma Study Group.** *Am J Ophthalmol* 1998;126:498-505 及 Drance S, et al. *Am J Ophthalmol* 2001;131:699-708 — 正常眼压青光眼中降眼压的有效性，以及视野异常进展的危险因素。
+6. 岩田和雄《低眼圧緑内障および原発開放隅角緑内障の病態と視神経障害機構》日眼会誌 96:1501-1531, 1992 — 日本 NTG 研究的源头文献，读日文原文。
+7. Quigley HA 的筛板系列经典（顺着上面综述的引文往回挖）。
+
+**读法建议**：用 Connected Papers 或 Semantic Scholar 以第 1、3 篇为种子做引文网络图，你会看到病因研究自然分成四个簇——力学、血流灌注、代谢/线粒体、免疫/胶质。选一个簇深钻。
+
+### 阶段 4：治疗前沿（现在正在发生的事）
+
+**A. 神经保护：烟酰胺（维生素 B3）**——这是当下最值得追的一条线。
+- 2026 年 10 月，一瓶 15 美元的高剂量维生素 B3（烟酰胺）正在全球 4 项大型 III 期临床试验中被当作青光眼首个潜在神经保护疗法测试。
+- 二期证据：II 期临床试验中烟酰胺联合丙酮酸改善了患者的视野；实验室研究发现口服补充两者的组合在预防青光眼性神经变性上优于单用其一；但烟酰胺尚未获批用于青光眼治疗，在临床试验之外使用需谨慎。
+- 关键试验（去 ClinicalTrials.gov 追踪）：TGNT（NCT05275738，III 期，瑞典）、NAMinG（NCT05405868，III 期，英国，496 人），NAMinG 的主要完成日期预计 2027-04-30；NIC-OAG 是一项 21 个月的双盲安慰剂对照 III 期试验，其 II 期 32 人研究显示口服 3 g/日烟酰胺加 3 g/日丙酮酸钙 9 周后视野检测位点中位改善 8 个。
+- 日本/韩国相关：正常眼压青光眼中烟酰胺补充的交叉安慰剂对照随机临床试验，53 名未治疗眼压 ≤18 mmHg 的 NTG 受试者（2026，Ha A, Kim YK, Williams PA 等）。
+- 综述：Hui F, Williams PA. "Vitamins and nutraceuticals in glaucoma research." 2026——注意其中提到烟酰胺安全性良好，但在对照临床试验环境下与丙酮酸合用时曾出现单例肝毒性。**这一条请不要自行照搬服用，剂量级别（1.5–3 g/日）属于药物剂量，需眼科医生管理。**
+
+**B. 再生 / 部分重编程**——最激进的一条线，而且就在今年。
+- Life Biosciences 的 ER-100 以 AAV 载体玻璃体腔注射递送三个山中因子（OSK），用于青光眼与 NAION 的视力恢复，是首个进入人体试验的部分表观遗传重编程疗法。
+- 时间线：2026 年 1 月宣布 IND 获批，6 月宣布首位受试者已接受 ER-100 给药；实际研究启动日 2026 年 3 月 2 日，截至 2026 年 8 月 27 日处于招募状态，适应症为开放角型青光眼和非动脉炎性前部缺血性视神经病变，该试验测试的是安全性与耐受性。它不测试全身年轻化、整体长寿或消费级生物年龄服务——这点很重要，别被营销层带偏。
+- 原始证据：Lu Y, Sinclair DA 等 *Nature* 2020 的 OSK 视神经再生论文，以及专利公开的数据——OSK 表达改善了青光眼诱导小鼠的视力与 RGC 功能下降；AAV 递送的多顺反子 OSK 部分重编程无毒并诱导中枢神经系统轴突再生。
+
+**C. 其他要扫一眼的**：《Advances in Neuroprotection in Glaucoma: Pharmacological Strategies and Emerging Technologies》里的药物总表；Rho 激酶抑制剂（日本已上市的 Ripasudil）；MIGS 微创手术；视网膜类器官与 RGC 移植；烟酰胺核糖（NR）作为 NAD 前体延缓 POAG 视神经变性的随机双盲试验（中国临床试验注册中心 1900021998）。
+
+### 阶段 5：动手做
+按可行性排序：
+
+1. **数据分析（零门槛，马上能做）**：UK Biobank 和 **MICrONS/FlyWire 的公开数据**都可申请或直接下载。做一个具体的小问题，比如"青光眼患者 OCT 的 GCC 变薄模式与视野缺损地图的对应关系"。MICrONS 的数据门户同时提供连接性与功能成像数据，可以写 Python 做形态学分类。
+2. **文献计量**：用 Python + PubMed API 做青光眼病因假说的二十年演变图。这是你那个"集成电路式可视化"直觉最容易落地的产出。
+3. **影像**：自己做一次 7T MRI 或扩散张量成像的视放射重建（需要找到合作实验室），验证 LGN 体积与视野缺损的相关性。
+4. **湿实验（需进实验室）**：微珠诱导小鼠高眼压模型 + 视神经挤压模型，这是领域标准模型，小鼠玻璃体腔注射微珠诱导青光眼，对照组注射不含微珠的生理盐水。配合 RGC 免疫染色（RBPMS/Brn3a）计数、轴浆运输示踪（CTB）、ERG（PhNR 成分）。
+5. **人类功能测量**：ERG 是这个领域的通用货币——试验结果显示烟酰胺组的视网膜内层功能（ERG 振幅）较安慰剂有统计学显著改善，学会读 PERG/PhNR 会让你看懂一大半神经保护论文。
+
+---
+
+## 四、在日本做这件事的具体抓手
+
+- **東北大学 中澤徹**教授组是日本 NTG 与前视野青光眼研究的中心，其组发表的前视野青光眼（PPG）相关工作，PPG 在指南第 5 版中定义为"OCT 上存在青光眼性视盘所见或视网膜神经纤维层缺损等提示青光眼的异常，但常规自动静态视野检查未见视野缺损的状态"——这正好是"早期诊断黑洞"的攻坚点。
+- **日本緑内障学会**年会、**日本眼科学会**总会可以旁听。
+- 教科书：《開放隅角緑内障》（医学書院）涵盖临床所需的基础研究、流行病学最新知识到实地诊疗最前线，依据指南第 5 版，含最新治疗药、白内障/青光眼同期手术、AI 与大数据等专题。
+
+---
+
+## 一句提醒
+
+如果你问这个是因为自己或家人被诊断了青光眼，上面的东西都不能替代看医生——**降眼压仍然是目前唯一被证实有效、且必须立刻开始的治疗**，神经保护和重编程都还在试验中。烟酰胺的试验剂量属于药物级，自行服用有肝毒性报告。另外日本 NTG 比例高意味着"眼压正常"不能排除青光眼，OCT 和视野必须做。
+
+要不要我把这条路线整理成一份带阅读清单和勾选进度的文档？
+
+**Sources:**
+- [緑内障診療ガイドライン(第5版) — Minds](https://minds.jcqhc.or.jp/summary/c00704/)
+- [MICrONS Explorer](https://microns-explorer.org/)
+- [EyeWire Museum](http://museum.eyewire.org)
+- [FlyWire Codex](https://codex.flywire.ai/)
+- [ClinicalTrials.gov NCT05405868 (NAMinG)](https://clinicaltrials.gov/study/NCT05405868)
+
+
+### A：Deep seek
+
+你提到的“像集成电路一样绘制人脑”的网站，最接近的是 **Human Connectome Project（人类连接组计划，HCP）** 的可视化平台。它提供脑结构连接与功能连接的图形化导航，可以“飞越”主要神经通路、缩放脑区并查看其功能。但需要说明：HCP 主要面向健康成人的全脑连接图谱，并不专门针对青光眼，也不以“眼耳鼻舌手”的感觉通路为唯一组织逻辑。不过，它可以作为你理解“视网膜—脑”通路在整体连接组中位置的背景工具。
+
+青光眼的核心病理是**视网膜神经节细胞（RGC）及其轴突的进行性丢失**，而 RGC 正是“眼”与“脑”之间的关键桥梁。因此，一条合理的研学路线应当从“视网膜—脑连接”出发，逐步深入 RGC 死亡机制，再延伸到神经保护与再生治疗。
+
+---
+
+### 研学路线总览
+
+**第一阶段：建立“眼—脑”连接的地图意识** → **第二阶段：聚焦 RGC 死亡机制** → **第三阶段：追踪神经保护与再生前沿** → **第四阶段：实验与临床转化**
+
+---
+
+### 第一阶段：脑连接图谱与视觉通路（1–2 周）
+
+**目标**：理解视网膜如何通过视神经、外侧膝状体、视皮层形成连接，以及 HCP 类工具能做什么、不能做什么。
+
+**推荐阅读/浏览**：
+- Human Connectome Project 官网及 Connectome Workbench 可视化平台。
+- 视觉通路基础：视网膜神经节细胞 → 视神经 → 视交叉 → 外侧膝状体（LGN）→ 初级视皮层（V1，Brodmann 17 区）。
+- 感觉皮层定位：Penfield 与 Boldrey 的经典躯体感觉映射（手、眼、鼻、舌在中央后回的 representation）。
+
+**关键认知**：HCP 展示的是**结构连接与功能连接**，不是“集成电路式的因果线路图”。青光眼的研究不能停留在“看地图”，必须进入细胞与分子机制。
+
+---
+
+### 第二阶段：RGC 死亡机制（3–4 周）
+
+**目标**：掌握青光眼中 RGC 为什么死、通过什么通路死。
+
+**核心论文/综述**：
+- **RGC 变性与跨突触变性**：综述阐述青光眼中 RGC 的顺行与逆行跨突触变性、轴突缺陷及视觉通路改变。
+- **RGC 死亡与保护**：总结神经营养因子缺乏、线粒体结构与功能受损、轴突运输障碍、钙稳态失衡、凋亡与自噬通路激活等机制。
+- **内质网应激与 CHOP 通路**：ATF4-CHOP 通路在人类青光眼供体视网膜和小鼠高眼压模型中被激活；RGC 中 CHOP 表达导致功能丧失和结构丢失。
+- **HPA 轴与昼夜节律**：青光眼诱导的视网膜变性 disrupts 光信号向视交叉上核（SCN）的传递，进而扰乱 HPA 轴的时间组织与皮质酮分泌。这条线索把“眼”与“脑”的内分泌调控直接连起来。
+
+**实验/方法线索**：
+- 微珠阻塞模型（microbead occlusion model）诱导高眼压。
+-  pattern electroretinogram（PERG）评估 RGC 功能。
+- 全视网膜铺片 RBPMS 抗体染色评估 RGC 结构丢失。
+
+---
+
+### 第三阶段：神经保护与再生治疗前沿（3–4 周）
+
+**目标**：了解当前从“降眼压”走向“直接保护 RGC”的主要策略。
+
+**基因编辑与基因治疗**：
+- **LNP 介导的碱基编辑**：脂质纳米颗粒（LNP）递送腺嘌呤碱基编辑器 mRNA 至小梁网细胞，单次给药使突变 myocilin 蛋白减少约 46%，减轻聚集与内质网应激，完全挽救青光眼表型，且未检测到脱靶编辑或眼毒性。
+- **ASP2767 基因治疗临床试验**：Astella 的 ASP2767 通过载体递送神经营养蛋白，I/II 期研究评估开放角青光眼患者的安全性与有效性，单次眼内注射，随访约 1 年。
+
+**线粒体与代谢干预**：
+- **环形扇区微针贴片**：共递送 Nmnat1 基因（脂质纳米颗粒包裹）与烟酰胺（NAM），提升小梁网细胞内 NAD+ 水平，逆转线粒体功能障碍，在 Dex 诱导小鼠模型中显著降低眼压并减轻小梁网纤维化。
+
+**神经电刺激**：
+- **经角膜电刺激（TES）**：TES-GPS 试验，随机双盲假刺激对照，50 例开放角青光眼患者，每周 30 分钟家庭 TES，主要终点为 18 个月后视野平均偏差变化。
+
+---
+
+### 第四阶段：实验与临床转化（持续）
+
+**建议实验路径**：
+1. **细胞水平**：原代人小梁网细胞（HTMC）模型，验证 LNP 递送效率与线粒体功能恢复。
+2. **动物模型**：微珠阻塞高眼压模型或 Tg.CreMYOCY437H 基因突变模型。
+3. **功能评估**：PERG、OCT、视野检查。
+4. **组织学**：RBPMS 染色计数 RGC、小梁网纤维化评估。
+
+**临床转化阅读**：
+- 关注 ClinicalTrials.gov 上 ASP2767（NCT 编号见试验记录）与 TES-GPS（NCT06682962）的更新。
+- 注意区分“特许/备案”与“完整型号合格证”的监管差异——这一点在你上一轮关于 YIVTOL 的讨论中已经出现过，在青光眼基因治疗中同样适用：早期临床试验的安全性与有效性数据需要独立验证。
+
+---
+
+### 书单建议
+
+| 层次 | 书目 | 用途 |
+|---|---|---|
+| 基础 | 《神经科学：探索脑》（Bear 等） | 视觉通路、RGC、皮层映射 |
+| 专科 | 《青光眼》（Shields 或 Kanski 眼科学相关章节） | 临床分类、眼压、视神经评估 |
+| 连接组 | 《Connectome》（Sebastian Seung） | 理解“连接组”概念与 HCP 背景 |
+| 方法 | 神经科学实验方法相关综述 | 动物模型、电生理、组织学 |
+
+---
+
+### 一句话总结
+
+**从 HCP 的“眼—脑连接地图”出发，以 RGC 死亡机制为轴心，以 LNP 基因编辑、NAD+ 代谢干预、TES 电刺激为三条治疗前沿线索，最终落到动物模型与临床试验的验证闭环。** 这条路线不追求“像集成电路一样画全脑”，而是把“眼耳鼻舌手”中的“眼”作为入口，沿视网膜—脑通路深入青光眼的分子病理与转化治疗。
+
+
 ## Z026/09/13（日）
 
 ### Q：波士頓,2026年6月9日(GLOBE NEWSWIRE) Life Biosciences, Inc.
